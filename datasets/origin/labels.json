@@ -1,0 +1,5101 @@
+{
+  "label_order": [
+    "initial",
+    "medial",
+    "final"
+  ],
+  "sets": [
+    {
+      "set_id": "set_01",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_02",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_03",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_04",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_05",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_06",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_07",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_08",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_09",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    },
+    {
+      "set_id": "set_10",
+      "syllable_order_agreement": 1.0,
+      "coverage": {
+        "initial": 19,
+        "medial": 21,
+        "final": 28
+      }
+    }
+  ],
+  "images": [
+    {
+      "image": "set_01/0.png",
+      "set_id": "set_01",
+      "text": "겺",
+      "jamo": [
+        "ㄱ",
+        "ㅕ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_01/1.png",
+      "set_id": "set_01",
+      "text": "끴",
+      "jamo": [
+        "ㄲ",
+        "ㅢ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_01/2.png",
+      "set_id": "set_01",
+      "text": "낸",
+      "jamo": [
+        "ㄴ",
+        "ㅐ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_01/3.png",
+      "set_id": "set_01",
+      "text": "삼",
+      "jamo": [
+        "ㅅ",
+        "ㅏ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_01/4.png",
+      "set_id": "set_01",
+      "text": "뻫",
+      "jamo": [
+        "ㅃ",
+        "ㅓ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_01/5.png",
+      "set_id": "set_01",
+      "text": "뱣",
+      "jamo": [
+        "ㅂ",
+        "ㅑ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_01/6.png",
+      "set_id": "set_01",
+      "text": "돗",
+      "jamo": [
+        "ㄷ",
+        "ㅗ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_01/7.png",
+      "set_id": "set_01",
+      "text": "뛳",
+      "jamo": [
+        "ㄸ",
+        "ㅟ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_01/8.png",
+      "set_id": "set_01",
+      "text": "퓽",
+      "jamo": [
+        "ㅍ",
+        "ㅠ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_01/9.png",
+      "set_id": "set_01",
+      "text": "둖",
+      "jamo": [
+        "ㄷ",
+        "ㅜ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_01/10.png",
+      "set_id": "set_01",
+      "text": "쏭",
+      "jamo": [
+        "ㅆ",
+        "ㅗ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_01/11.png",
+      "set_id": "set_01",
+      "text": "흺",
+      "jamo": [
+        "ㅎ",
+        "ㅢ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_01/12.png",
+      "set_id": "set_01",
+      "text": "걽",
+      "jamo": [
+        "ㄱ",
+        "ㅓ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_01/13.png",
+      "set_id": "set_01",
+      "text": "뜰",
+      "jamo": [
+        "ㄸ",
+        "ㅡ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_01/14.png",
+      "set_id": "set_01",
+      "text": "뙇",
+      "jamo": [
+        "ㄸ",
+        "ㅘ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_01/15.png",
+      "set_id": "set_01",
+      "text": "묂",
+      "jamo": [
+        "ㅁ",
+        "ㅚ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_01/16.png",
+      "set_id": "set_01",
+      "text": "묕",
+      "jamo": [
+        "ㅁ",
+        "ㅚ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_01/17.png",
+      "set_id": "set_01",
+      "text": "슊",
+      "jamo": [
+        "ㅅ",
+        "ㅠ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_01/18.png",
+      "set_id": "set_01",
+      "text": "쳼",
+      "jamo": [
+        "ㅊ",
+        "ㅖ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_01/19.png",
+      "set_id": "set_01",
+      "text": "퐡",
+      "jamo": [
+        "ㅍ",
+        "ㅘ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_01/20.png",
+      "set_id": "set_01",
+      "text": "댍",
+      "jamo": [
+        "ㄷ",
+        "ㅐ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_01/21.png",
+      "set_id": "set_01",
+      "text": "퉤",
+      "jamo": [
+        "ㅌ",
+        "ㅞ",
+        null
+      ]
+    },
+    {
+      "image": "set_01/22.png",
+      "set_id": "set_01",
+      "text": "뾘",
+      "jamo": [
+        "ㅃ",
+        "ㅚ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_01/23.png",
+      "set_id": "set_01",
+      "text": "쨱",
+      "jamo": [
+        "ㅉ",
+        "ㅒ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_01/24.png",
+      "set_id": "set_01",
+      "text": "퀰",
+      "jamo": [
+        "ㅋ",
+        "ㅞ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_01/25.png",
+      "set_id": "set_01",
+      "text": "큈",
+      "jamo": [
+        "ㅋ",
+        "ㅟ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_01/26.png",
+      "set_id": "set_01",
+      "text": "절",
+      "jamo": [
+        "ㅈ",
+        "ㅓ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_01/27.png",
+      "set_id": "set_01",
+      "text": "젝",
+      "jamo": [
+        "ㅈ",
+        "ㅔ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_01/28.png",
+      "set_id": "set_01",
+      "text": "젧",
+      "jamo": [
+        "ㅈ",
+        "ㅔ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_01/29.png",
+      "set_id": "set_01",
+      "text": "왥",
+      "jamo": [
+        "ㅇ",
+        "ㅙ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_01/30.png",
+      "set_id": "set_01",
+      "text": "웈",
+      "jamo": [
+        "ㅇ",
+        "ㅜ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_01/31.png",
+      "set_id": "set_01",
+      "text": "맂",
+      "jamo": [
+        "ㄹ",
+        "ㅣ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_01/32.png",
+      "set_id": "set_01",
+      "text": "맙",
+      "jamo": [
+        "ㅁ",
+        "ㅏ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_01/33.png",
+      "set_id": "set_01",
+      "text": "놳",
+      "jamo": [
+        "ㄴ",
+        "ㅙ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_01/34.png",
+      "set_id": "set_01",
+      "text": "놾",
+      "jamo": [
+        "ㄴ",
+        "ㅙ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_01/35.png",
+      "set_id": "set_01",
+      "text": "춋",
+      "jamo": [
+        "ㅊ",
+        "ㅛ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_01/36.png",
+      "set_id": "set_01",
+      "text": "춣",
+      "jamo": [
+        "ㅊ",
+        "ㅜ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_01/37.png",
+      "set_id": "set_01",
+      "text": "껿",
+      "jamo": [
+        "ㄲ",
+        "ㅕ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_01/38.png",
+      "set_id": "set_01",
+      "text": "싗",
+      "jamo": [
+        "ㅅ",
+        "ㅢ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_01/39.png",
+      "set_id": "set_01",
+      "text": "썊",
+      "jamo": [
+        "ㅆ",
+        "ㅑ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_01/40.png",
+      "set_id": "set_01",
+      "text": "뤚",
+      "jamo": [
+        "ㄹ",
+        "ㅝ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_01/41.png",
+      "set_id": "set_01",
+      "text": "찑",
+      "jamo": [
+        "ㅉ",
+        "ㅣ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_01/42.png",
+      "set_id": "set_01",
+      "text": "콊",
+      "jamo": [
+        "ㅋ",
+        "ㅖ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_01/43.png",
+      "set_id": "set_01",
+      "text": "쁢",
+      "jamo": [
+        "ㅃ",
+        "ㅡ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_01/44.png",
+      "set_id": "set_01",
+      "text": "햸",
+      "jamo": [
+        "ㅎ",
+        "ㅒ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_01/45.png",
+      "set_id": "set_01",
+      "text": "꿮",
+      "jamo": [
+        "ㄲ",
+        "ㅝ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_01/46.png",
+      "set_id": "set_01",
+      "text": "턖",
+      "jamo": [
+        "ㅌ",
+        "ㅒ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_01/47.png",
+      "set_id": "set_01",
+      "text": "뵭",
+      "jamo": [
+        "ㅂ",
+        "ㅛ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_01/48.png",
+      "set_id": "set_01",
+      "text": "쓰",
+      "jamo": [
+        "ㅆ",
+        "ㅡ",
+        null
+      ]
+    },
+    {
+      "image": "set_01/49.png",
+      "set_id": "set_01",
+      "text": "톋",
+      "jamo": [
+        "ㅌ",
+        "ㅖ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_02/0.png",
+      "set_id": "set_02",
+      "text": "뀵",
+      "jamo": [
+        "ㄲ",
+        "ㅠ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_02/1.png",
+      "set_id": "set_02",
+      "text": "뺫",
+      "jamo": [
+        "ㅃ",
+        "ㅑ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_02/2.png",
+      "set_id": "set_02",
+      "text": "뱞",
+      "jamo": [
+        "ㅂ",
+        "ㅑ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_02/3.png",
+      "set_id": "set_02",
+      "text": "뉙",
+      "jamo": [
+        "ㄴ",
+        "ㅟ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_02/4.png",
+      "set_id": "set_02",
+      "text": "쭻",
+      "jamo": [
+        "ㅉ",
+        "ㅝ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_02/5.png",
+      "set_id": "set_02",
+      "text": "렍",
+      "jamo": [
+        "ㄹ",
+        "ㅔ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_02/6.png",
+      "set_id": "set_02",
+      "text": "퓴",
+      "jamo": [
+        "ㅍ",
+        "ㅠ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_02/7.png",
+      "set_id": "set_02",
+      "text": "픩",
+      "jamo": [
+        "ㅍ",
+        "ㅢ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_02/8.png",
+      "set_id": "set_02",
+      "text": "뒗",
+      "jamo": [
+        "ㄷ",
+        "ㅞ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_02/9.png",
+      "set_id": "set_02",
+      "text": "뒡",
+      "jamo": [
+        "ㄷ",
+        "ㅞ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_02/10.png",
+      "set_id": "set_02",
+      "text": "쑤",
+      "jamo": [
+        "ㅆ",
+        "ㅜ",
+        null
+      ]
+    },
+    {
+      "image": "set_02/11.png",
+      "set_id": "set_02",
+      "text": "쎟",
+      "jamo": [
+        "ㅆ",
+        "ㅔ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_02/12.png",
+      "set_id": "set_02",
+      "text": "쏠",
+      "jamo": [
+        "ㅆ",
+        "ㅗ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_02/13.png",
+      "set_id": "set_02",
+      "text": "흛",
+      "jamo": [
+        "ㅎ",
+        "ㅡ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_02/14.png",
+      "set_id": "set_02",
+      "text": "볍",
+      "jamo": [
+        "ㅂ",
+        "ㅕ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_02/15.png",
+      "set_id": "set_02",
+      "text": "갣",
+      "jamo": [
+        "ㄱ",
+        "ㅐ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_02/16.png",
+      "set_id": "set_02",
+      "text": "거",
+      "jamo": [
+        "ㄱ",
+        "ㅓ",
+        null
+      ]
+    },
+    {
+      "image": "set_02/17.png",
+      "set_id": "set_02",
+      "text": "뗣",
+      "jamo": [
+        "ㄸ",
+        "ㅕ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_02/18.png",
+      "set_id": "set_02",
+      "text": "똈",
+      "jamo": [
+        "ㄸ",
+        "ㅖ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_02/19.png",
+      "set_id": "set_02",
+      "text": "뫣",
+      "jamo": [
+        "ㅁ",
+        "ㅙ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_02/20.png",
+      "set_id": "set_02",
+      "text": "푄",
+      "jamo": [
+        "ㅍ",
+        "ㅚ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_02/21.png",
+      "set_id": "set_02",
+      "text": "훈",
+      "jamo": [
+        "ㅎ",
+        "ㅜ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_02/22.png",
+      "set_id": "set_02",
+      "text": "휋",
+      "jamo": [
+        "ㅎ",
+        "ㅞ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_02/23.png",
+      "set_id": "set_02",
+      "text": "툦",
+      "jamo": [
+        "ㅌ",
+        "ㅛ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_02/24.png",
+      "set_id": "set_02",
+      "text": "퀂",
+      "jamo": [
+        "ㅋ",
+        "ㅝ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_02/25.png",
+      "set_id": "set_02",
+      "text": "잩",
+      "jamo": [
+        "ㅈ",
+        "ㅏ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_02/26.png",
+      "set_id": "set_02",
+      "text": "딐",
+      "jamo": [
+        "ㄷ",
+        "ㅢ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_02/27.png",
+      "set_id": "set_02",
+      "text": "떜",
+      "jamo": [
+        "ㄸ",
+        "ㅒ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_02/28.png",
+      "set_id": "set_02",
+      "text": "옴",
+      "jamo": [
+        "ㅇ",
+        "ㅗ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_02/29.png",
+      "set_id": "set_02",
+      "text": "왉",
+      "jamo": [
+        "ㅇ",
+        "ㅘ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_02/30.png",
+      "set_id": "set_02",
+      "text": "맹",
+      "jamo": [
+        "ㅁ",
+        "ㅐ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_02/31.png",
+      "set_id": "set_02",
+      "text": "먳",
+      "jamo": [
+        "ㅁ",
+        "ㅒ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_02/32.png",
+      "set_id": "set_02",
+      "text": "윦",
+      "jamo": [
+        "ㅇ",
+        "ㅠ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_02/33.png",
+      "set_id": "set_02",
+      "text": "놢",
+      "jamo": [
+        "ㄴ",
+        "ㅘ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_02/34.png",
+      "set_id": "set_02",
+      "text": "뇭",
+      "jamo": [
+        "ㄴ",
+        "ㅛ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_02/35.png",
+      "set_id": "set_02",
+      "text": "껎",
+      "jamo": [
+        "ㄲ",
+        "ㅓ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_02/36.png",
+      "set_id": "set_02",
+      "text": "찲",
+      "jamo": [
+        "ㅊ",
+        "ㅏ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_02/37.png",
+      "set_id": "set_02",
+      "text": "깅",
+      "jamo": [
+        "ㄱ",
+        "ㅣ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_02/38.png",
+      "set_id": "set_02",
+      "text": "졄",
+      "jamo": [
+        "ㅈ",
+        "ㅕ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_02/39.png",
+      "set_id": "set_02",
+      "text": "클",
+      "jamo": [
+        "ㅋ",
+        "ㅡ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_02/40.png",
+      "set_id": "set_02",
+      "text": "탿",
+      "jamo": [
+        "ㅌ",
+        "ㅑ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_02/41.png",
+      "set_id": "set_02",
+      "text": "솆",
+      "jamo": [
+        "ㅅ",
+        "ㅖ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_02/42.png",
+      "set_id": "set_02",
+      "text": "쇆",
+      "jamo": [
+        "ㅅ",
+        "ㅙ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_02/43.png",
+      "set_id": "set_02",
+      "text": "뷮",
+      "jamo": [
+        "ㅂ",
+        "ㅟ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_02/44.png",
+      "set_id": "set_02",
+      "text": "뺍",
+      "jamo": [
+        "ㅃ",
+        "ㅐ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_02/45.png",
+      "set_id": "set_02",
+      "text": "쪃",
+      "jamo": [
+        "ㅉ",
+        "ㅔ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_02/46.png",
+      "set_id": "set_02",
+      "text": "쫢",
+      "jamo": [
+        "ㅉ",
+        "ㅘ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_02/47.png",
+      "set_id": "set_02",
+      "text": "칦",
+      "jamo": [
+        "ㅊ",
+        "ㅣ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_02/48.png",
+      "set_id": "set_02",
+      "text": "뢲",
+      "jamo": [
+        "ㄹ",
+        "ㅚ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_02/49.png",
+      "set_id": "set_02",
+      "text": "뤇",
+      "jamo": [
+        "ㄹ",
+        "ㅝ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_03/0.png",
+      "set_id": "set_03",
+      "text": "곫",
+      "jamo": [
+        "ㄱ",
+        "ㅗ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_03/1.png",
+      "set_id": "set_03",
+      "text": "굟",
+      "jamo": [
+        "ㄱ",
+        "ㅛ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_03/2.png",
+      "set_id": "set_03",
+      "text": "섡",
+      "jamo": [
+        "ㅅ",
+        "ㅓ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_03/3.png",
+      "set_id": "set_03",
+      "text": "뼇",
+      "jamo": [
+        "ㅃ",
+        "ㅔ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_03/4.png",
+      "set_id": "set_03",
+      "text": "뱡",
+      "jamo": [
+        "ㅂ",
+        "ㅑ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_03/5.png",
+      "set_id": "set_03",
+      "text": "뚣",
+      "jamo": [
+        "ㄸ",
+        "ㅜ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_03/6.png",
+      "set_id": "set_03",
+      "text": "쮓",
+      "jamo": [
+        "ㅉ",
+        "ㅞ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_03/7.png",
+      "set_id": "set_03",
+      "text": "풠",
+      "jamo": [
+        "ㅍ",
+        "ㅝ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_03/8.png",
+      "set_id": "set_03",
+      "text": "쒍",
+      "jamo": [
+        "ㅆ",
+        "ㅝ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_03/9.png",
+      "set_id": "set_03",
+      "text": "힋",
+      "jamo": [
+        "ㅎ",
+        "ㅣ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_03/10.png",
+      "set_id": "set_03",
+      "text": "봭",
+      "jamo": [
+        "ㅂ",
+        "ㅙ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_03/11.png",
+      "set_id": "set_03",
+      "text": "갘",
+      "jamo": [
+        "ㄱ",
+        "ㅏ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_03/12.png",
+      "set_id": "set_03",
+      "text": "띈",
+      "jamo": [
+        "ㄸ",
+        "ㅢ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_03/13.png",
+      "set_id": "set_03",
+      "text": "랦",
+      "jamo": [
+        "ㄹ",
+        "ㅐ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_03/14.png",
+      "set_id": "set_03",
+      "text": "멸",
+      "jamo": [
+        "ㅁ",
+        "ㅕ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_03/15.png",
+      "set_id": "set_03",
+      "text": "슞",
+      "jamo": [
+        "ㅅ",
+        "ㅠ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_03/16.png",
+      "set_id": "set_03",
+      "text": "쳚",
+      "jamo": [
+        "ㅊ",
+        "ㅕ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_03/17.png",
+      "set_id": "set_03",
+      "text": "폾",
+      "jamo": [
+        "ㅍ",
+        "ㅗ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_03/18.png",
+      "set_id": "set_03",
+      "text": "푵",
+      "jamo": [
+        "ㅍ",
+        "ㅛ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_03/19.png",
+      "set_id": "set_03",
+      "text": "덏",
+      "jamo": [
+        "ㄷ",
+        "ㅒ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_03/20.png",
+      "set_id": "set_03",
+      "text": "덵",
+      "jamo": [
+        "ㄷ",
+        "ㅔ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_03/21.png",
+      "set_id": "set_03",
+      "text": "툒",
+      "jamo": [
+        "ㅌ",
+        "ㅛ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_03/22.png",
+      "set_id": "set_03",
+      "text": "뾢",
+      "jamo": [
+        "ㅃ",
+        "ㅚ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_03/23.png",
+      "set_id": "set_03",
+      "text": "줽",
+      "jamo": [
+        "ㅈ",
+        "ㅞ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_03/24.png",
+      "set_id": "set_03",
+      "text": "쥦",
+      "jamo": [
+        "ㅈ",
+        "ㅟ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_03/25.png",
+      "set_id": "set_03",
+      "text": "잤",
+      "jamo": [
+        "ㅈ",
+        "ㅏ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_03/26.png",
+      "set_id": "set_03",
+      "text": "왓",
+      "jamo": [
+        "ㅇ",
+        "ㅘ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_03/27.png",
+      "set_id": "set_03",
+      "text": "욻",
+      "jamo": [
+        "ㅇ",
+        "ㅜ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_03/28.png",
+      "set_id": "set_03",
+      "text": "먝",
+      "jamo": [
+        "ㅁ",
+        "ㅒ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_03/29.png",
+      "set_id": "set_03",
+      "text": "꼹",
+      "jamo": [
+        "ㄲ",
+        "ㅗ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_03/30.png",
+      "set_id": "set_03",
+      "text": "릈",
+      "jamo": [
+        "ㄹ",
+        "ㅡ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_03/31.png",
+      "set_id": "set_03",
+      "text": "쯒",
+      "jamo": [
+        "ㅉ",
+        "ㅠ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_03/32.png",
+      "set_id": "set_03",
+      "text": "찿",
+      "jamo": [
+        "ㅊ",
+        "ㅏ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_03/33.png",
+      "set_id": "set_03",
+      "text": "콀",
+      "jamo": [
+        "ㅋ",
+        "ㅖ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_03/34.png",
+      "set_id": "set_03",
+      "text": "쾴",
+      "jamo": [
+        "ㅋ",
+        "ㅚ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_03/35.png",
+      "set_id": "set_03",
+      "text": "틣",
+      "jamo": [
+        "ㅌ",
+        "ㅢ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_03/36.png",
+      "set_id": "set_03",
+      "text": "쁜",
+      "jamo": [
+        "ㅃ",
+        "ㅡ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_03/37.png",
+      "set_id": "set_03",
+      "text": "핶",
+      "jamo": [
+        "ㅎ",
+        "ㅐ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_03/38.png",
+      "set_id": "set_03",
+      "text": "햄",
+      "jamo": [
+        "ㅎ",
+        "ㅐ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_03/39.png",
+      "set_id": "set_03",
+      "text": "뀒",
+      "jamo": [
+        "ㄲ",
+        "ㅟ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_03/40.png",
+      "set_id": "set_03",
+      "text": "킵",
+      "jamo": [
+        "ㅋ",
+        "ㅣ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_03/41.png",
+      "set_id": "set_03",
+      "text": "턒",
+      "jamo": [
+        "ㅌ",
+        "ㅑ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_03/42.png",
+      "set_id": "set_03",
+      "text": "넙",
+      "jamo": [
+        "ㄴ",
+        "ㅓ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_03/43.png",
+      "set_id": "set_03",
+      "text": "녜",
+      "jamo": [
+        "ㄴ",
+        "ㅖ",
+        null
+      ]
+    },
+    {
+      "image": "set_03/44.png",
+      "set_id": "set_03",
+      "text": "쇔",
+      "jamo": [
+        "ㅅ",
+        "ㅙ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_03/45.png",
+      "set_id": "set_03",
+      "text": "췯",
+      "jamo": [
+        "ㅊ",
+        "ㅟ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_03/46.png",
+      "set_id": "set_03",
+      "text": "빟",
+      "jamo": [
+        "ㅂ",
+        "ㅣ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_03/47.png",
+      "set_id": "set_03",
+      "text": "씉",
+      "jamo": [
+        "ㅆ",
+        "ㅡ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_03/48.png",
+      "set_id": "set_03",
+      "text": "쫘",
+      "jamo": [
+        "ㅉ",
+        "ㅘ",
+        null
+      ]
+    },
+    {
+      "image": "set_03/49.png",
+      "set_id": "set_03",
+      "text": "뢂",
+      "jamo": [
+        "ㄹ",
+        "ㅘ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_04/0.png",
+      "set_id": "set_04",
+      "text": "낫",
+      "jamo": [
+        "ㄴ",
+        "ㅏ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_04/1.png",
+      "set_id": "set_04",
+      "text": "섟",
+      "jamo": [
+        "ㅅ",
+        "ㅓ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_04/2.png",
+      "set_id": "set_04",
+      "text": "뺱",
+      "jamo": [
+        "ㅃ",
+        "ㅑ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_04/3.png",
+      "set_id": "set_04",
+      "text": "뎮",
+      "jamo": [
+        "ㄷ",
+        "ㅖ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_04/4.png",
+      "set_id": "set_04",
+      "text": "뙵",
+      "jamo": [
+        "ㄸ",
+        "ㅚ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_04/5.png",
+      "set_id": "set_04",
+      "text": "엣",
+      "jamo": [
+        "ㅇ",
+        "ㅔ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_04/6.png",
+      "set_id": "set_04",
+      "text": "쭡",
+      "jamo": [
+        "ㅉ",
+        "ㅜ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_04/7.png",
+      "set_id": "set_04",
+      "text": "쮃",
+      "jamo": [
+        "ㅉ",
+        "ㅞ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_04/8.png",
+      "set_id": "set_04",
+      "text": "쮒",
+      "jamo": [
+        "ㅉ",
+        "ㅞ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_04/9.png",
+      "set_id": "set_04",
+      "text": "풥",
+      "jamo": [
+        "ㅍ",
+        "ㅝ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_04/10.png",
+      "set_id": "set_04",
+      "text": "믄",
+      "jamo": [
+        "ㅁ",
+        "ㅡ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_04/11.png",
+      "set_id": "set_04",
+      "text": "믊",
+      "jamo": [
+        "ㅁ",
+        "ㅡ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_04/12.png",
+      "set_id": "set_04",
+      "text": "쑆",
+      "jamo": [
+        "ㅆ",
+        "ㅚ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_04/13.png",
+      "set_id": "set_04",
+      "text": "벧",
+      "jamo": [
+        "ㅂ",
+        "ㅔ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_04/14.png",
+      "set_id": "set_04",
+      "text": "볶",
+      "jamo": [
+        "ㅂ",
+        "ㅗ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_04/15.png",
+      "set_id": "set_04",
+      "text": "뗪",
+      "jamo": [
+        "ㄸ",
+        "ㅕ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_04/16.png",
+      "set_id": "set_04",
+      "text": "뫮",
+      "jamo": [
+        "ㅁ",
+        "ㅙ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_04/17.png",
+      "set_id": "set_04",
+      "text": "쳨",
+      "jamo": [
+        "ㅊ",
+        "ㅕ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_04/18.png",
+      "set_id": "set_04",
+      "text": "쳻",
+      "jamo": [
+        "ㅊ",
+        "ㅖ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_04/19.png",
+      "set_id": "set_04",
+      "text": "퐗",
+      "jamo": [
+        "ㅍ",
+        "ㅘ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_04/20.png",
+      "set_id": "set_04",
+      "text": "덄",
+      "jamo": [
+        "ㄷ",
+        "ㅒ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_04/21.png",
+      "set_id": "set_04",
+      "text": "퍐",
+      "jamo": [
+        "ㅍ",
+        "ㅑ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_04/22.png",
+      "set_id": "set_04",
+      "text": "횰",
+      "jamo": [
+        "ㅎ",
+        "ㅛ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_04/23.png",
+      "set_id": "set_04",
+      "text": "흁",
+      "jamo": [
+        "ㅎ",
+        "ㅠ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_04/24.png",
+      "set_id": "set_04",
+      "text": "툚",
+      "jamo": [
+        "ㅌ",
+        "ㅛ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_04/25.png",
+      "set_id": "set_04",
+      "text": "즥",
+      "jamo": [
+        "ㅈ",
+        "ㅢ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_04/26.png",
+      "set_id": "set_04",
+      "text": "쟏",
+      "jamo": [
+        "ㅈ",
+        "ㅑ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_04/27.png",
+      "set_id": "set_04",
+      "text": "웙",
+      "jamo": [
+        "ㅇ",
+        "ㅝ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_04/28.png",
+      "set_id": "set_04",
+      "text": "뇌",
+      "jamo": [
+        "ㄴ",
+        "ㅚ",
+        null
+      ]
+    },
+    {
+      "image": "set_04/29.png",
+      "set_id": "set_04",
+      "text": "껐",
+      "jamo": [
+        "ㄲ",
+        "ㅓ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_04/30.png",
+      "set_id": "set_04",
+      "text": "꽈",
+      "jamo": [
+        "ㄲ",
+        "ㅘ",
+        null
+      ]
+    },
+    {
+      "image": "set_04/31.png",
+      "set_id": "set_04",
+      "text": "심",
+      "jamo": [
+        "ㅅ",
+        "ㅣ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_04/32.png",
+      "set_id": "set_04",
+      "text": "썑",
+      "jamo": [
+        "ㅆ",
+        "ㅒ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_04/33.png",
+      "set_id": "set_04",
+      "text": "뤻",
+      "jamo": [
+        "ㄹ",
+        "ㅞ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_04/34.png",
+      "set_id": "set_04",
+      "text": "륅",
+      "jamo": [
+        "ㄹ",
+        "ㅟ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_04/35.png",
+      "set_id": "set_04",
+      "text": "륇",
+      "jamo": [
+        "ㄹ",
+        "ㅟ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_04/36.png",
+      "set_id": "set_04",
+      "text": "켗",
+      "jamo": [
+        "ㅋ",
+        "ㅔ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_04/37.png",
+      "set_id": "set_04",
+      "text": "콍",
+      "jamo": [
+        "ㅋ",
+        "ㅖ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_04/38.png",
+      "set_id": "set_04",
+      "text": "쾤",
+      "jamo": [
+        "ㅋ",
+        "ㅙ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_04/39.png",
+      "set_id": "set_04",
+      "text": "튲",
+      "jamo": [
+        "ㅌ",
+        "ㅠ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_04/40.png",
+      "set_id": "set_04",
+      "text": "삙",
+      "jamo": [
+        "ㅃ",
+        "ㅣ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_04/41.png",
+      "set_id": "set_04",
+      "text": "헜",
+      "jamo": [
+        "ㅎ",
+        "ㅓ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_04/42.png",
+      "set_id": "set_04",
+      "text": "꺂",
+      "jamo": [
+        "ㄲ",
+        "ㅐ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_04/43.png",
+      "set_id": "set_04",
+      "text": "국",
+      "jamo": [
+        "ㄱ",
+        "ㅜ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_04/44.png",
+      "set_id": "set_04",
+      "text": "귐",
+      "jamo": [
+        "ㄱ",
+        "ㅟ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_04/45.png",
+      "set_id": "set_04",
+      "text": "녾",
+      "jamo": [
+        "ㄴ",
+        "ㅗ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_04/46.png",
+      "set_id": "set_04",
+      "text": "솚",
+      "jamo": [
+        "ㅅ",
+        "ㅗ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_04/47.png",
+      "set_id": "set_04",
+      "text": "븭",
+      "jamo": [
+        "ㅂ",
+        "ㅢ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_04/48.png",
+      "set_id": "set_04",
+      "text": "빵",
+      "jamo": [
+        "ㅃ",
+        "ㅏ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_04/49.png",
+      "set_id": "set_04",
+      "text": "앫",
+      "jamo": [
+        "ㅇ",
+        "ㅐ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_05/0.png",
+      "set_id": "set_05",
+      "text": "생",
+      "jamo": [
+        "ㅅ",
+        "ㅐ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_05/1.png",
+      "set_id": "set_05",
+      "text": "믔",
+      "jamo": [
+        "ㅁ",
+        "ㅡ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_05/2.png",
+      "set_id": "set_05",
+      "text": "믞",
+      "jamo": [
+        "ㅁ",
+        "ㅢ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_05/3.png",
+      "set_id": "set_05",
+      "text": "뉒",
+      "jamo": [
+        "ㄴ",
+        "ㅞ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_05/4.png",
+      "set_id": "set_05",
+      "text": "됺",
+      "jamo": [
+        "ㄷ",
+        "ㅛ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_05/5.png",
+      "set_id": "set_05",
+      "text": "뙦",
+      "jamo": [
+        "ㄸ",
+        "ㅚ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_05/6.png",
+      "set_id": "set_05",
+      "text": "뚯",
+      "jamo": [
+        "ㄸ",
+        "ㅜ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_05/7.png",
+      "set_id": "set_05",
+      "text": "뚰",
+      "jamo": [
+        "ㄸ",
+        "ㅜ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_05/8.png",
+      "set_id": "set_05",
+      "text": "렔",
+      "jamo": [
+        "ㄹ",
+        "ㅔ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_05/9.png",
+      "set_id": "set_05",
+      "text": "퓝",
+      "jamo": [
+        "ㅍ",
+        "ㅟ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_05/10.png",
+      "set_id": "set_05",
+      "text": "둩",
+      "jamo": [
+        "ㄷ",
+        "ㅜ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_05/11.png",
+      "set_id": "set_05",
+      "text": "쐚",
+      "jamo": [
+        "ㅆ",
+        "ㅙ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_05/12.png",
+      "set_id": "set_05",
+      "text": "쎡",
+      "jamo": [
+        "ㅆ",
+        "ㅕ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_05/13.png",
+      "set_id": "set_05",
+      "text": "흟",
+      "jamo": [
+        "ㅎ",
+        "ㅡ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_05/14.png",
+      "set_id": "set_05",
+      "text": "봁",
+      "jamo": [
+        "ㅂ",
+        "ㅗ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_05/15.png",
+      "set_id": "set_05",
+      "text": "간",
+      "jamo": [
+        "ㄱ",
+        "ㅏ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_05/16.png",
+      "set_id": "set_05",
+      "text": "걢",
+      "jamo": [
+        "ㄱ",
+        "ㅒ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_05/17.png",
+      "set_id": "set_05",
+      "text": "랉",
+      "jamo": [
+        "ㄹ",
+        "ㅏ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_05/18.png",
+      "set_id": "set_05",
+      "text": "댬",
+      "jamo": [
+        "ㄷ",
+        "ㅑ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_05/19.png",
+      "set_id": "set_05",
+      "text": "펖",
+      "jamo": [
+        "ㅍ",
+        "ㅓ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_05/20.png",
+      "set_id": "set_05",
+      "text": "뿫",
+      "jamo": [
+        "ㅃ",
+        "ㅝ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_05/21.png",
+      "set_id": "set_05",
+      "text": "죥",
+      "jamo": [
+        "ㅈ",
+        "ㅛ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_05/22.png",
+      "set_id": "set_05",
+      "text": "퀽",
+      "jamo": [
+        "ㅋ",
+        "ㅟ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_05/23.png",
+      "set_id": "set_05",
+      "text": "쟼",
+      "jamo": [
+        "ㅈ",
+        "ㅒ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_05/24.png",
+      "set_id": "set_05",
+      "text": "옭",
+      "jamo": [
+        "ㅇ",
+        "ㅗ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_05/25.png",
+      "set_id": "set_05",
+      "text": "웗",
+      "jamo": [
+        "ㅇ",
+        "ㅝ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_05/26.png",
+      "set_id": "set_05",
+      "text": "읩",
+      "jamo": [
+        "ㅇ",
+        "ㅢ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_05/27.png",
+      "set_id": "set_05",
+      "text": "꼆",
+      "jamo": [
+        "ㄲ",
+        "ㅕ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_05/28.png",
+      "set_id": "set_05",
+      "text": "꽬",
+      "jamo": [
+        "ㄲ",
+        "ㅙ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_05/29.png",
+      "set_id": "set_05",
+      "text": "팋",
+      "jamo": [
+        "ㅌ",
+        "ㅣ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_05/30.png",
+      "set_id": "set_05",
+      "text": "핮",
+      "jamo": [
+        "ㅎ",
+        "ㅏ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_05/31.png",
+      "set_id": "set_05",
+      "text": "햟",
+      "jamo": [
+        "ㅎ",
+        "ㅑ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_05/32.png",
+      "set_id": "set_05",
+      "text": "꾣",
+      "jamo": [
+        "ㄲ",
+        "ㅛ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_05/33.png",
+      "set_id": "set_05",
+      "text": "죛",
+      "jamo": [
+        "ㅈ",
+        "ㅚ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_05/34.png",
+      "set_id": "set_05",
+      "text": "킼",
+      "jamo": [
+        "ㅋ",
+        "ㅣ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_05/35.png",
+      "set_id": "set_05",
+      "text": "궣",
+      "jamo": [
+        "ㄱ",
+        "ㅝ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_05/36.png",
+      "set_id": "set_05",
+      "text": "넹",
+      "jamo": [
+        "ㄴ",
+        "ㅔ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_05/37.png",
+      "set_id": "set_05",
+      "text": "셙",
+      "jamo": [
+        "ㅅ",
+        "ㅕ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_05/38.png",
+      "set_id": "set_05",
+      "text": "솊",
+      "jamo": [
+        "ㅅ",
+        "ㅖ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_05/39.png",
+      "set_id": "set_05",
+      "text": "츄",
+      "jamo": [
+        "ㅊ",
+        "ㅠ",
+        null
+      ]
+    },
+    {
+      "image": "set_05/40.png",
+      "set_id": "set_05",
+      "text": "츋",
+      "jamo": [
+        "ㅊ",
+        "ㅠ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_05/41.png",
+      "set_id": "set_05",
+      "text": "칎",
+      "jamo": [
+        "ㅊ",
+        "ㅢ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_05/42.png",
+      "set_id": "set_05",
+      "text": "뺀",
+      "jamo": [
+        "ㅃ",
+        "ㅐ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_05/43.png",
+      "set_id": "set_05",
+      "text": "붹",
+      "jamo": [
+        "ㅂ",
+        "ㅞ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_05/44.png",
+      "set_id": "set_05",
+      "text": "씫",
+      "jamo": [
+        "ㅆ",
+        "ㅣ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_05/45.png",
+      "set_id": "set_05",
+      "text": "턺",
+      "jamo": [
+        "ㅌ",
+        "ㅓ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_05/46.png",
+      "set_id": "set_05",
+      "text": "퇌",
+      "jamo": [
+        "ㅌ",
+        "ㅘ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_05/47.png",
+      "set_id": "set_05",
+      "text": "쪷",
+      "jamo": [
+        "ㅉ",
+        "ㅖ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_05/48.png",
+      "set_id": "set_05",
+      "text": "쫠",
+      "jamo": [
+        "ㅉ",
+        "ㅘ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_05/49.png",
+      "set_id": "set_05",
+      "text": "뢠",
+      "jamo": [
+        "ㄹ",
+        "ㅙ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_06/0.png",
+      "set_id": "set_06",
+      "text": "뀼",
+      "jamo": [
+        "ㄲ",
+        "ㅠ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_06/1.png",
+      "set_id": "set_06",
+      "text": "끋",
+      "jamo": [
+        "ㄲ",
+        "ㅡ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_06/2.png",
+      "set_id": "set_06",
+      "text": "낓",
+      "jamo": [
+        "ㄲ",
+        "ㅣ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_06/3.png",
+      "set_id": "set_06",
+      "text": "샌",
+      "jamo": [
+        "ㅅ",
+        "ㅐ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_06/4.png",
+      "set_id": "set_06",
+      "text": "뺽",
+      "jamo": [
+        "ㅃ",
+        "ㅒ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_06/5.png",
+      "set_id": "set_06",
+      "text": "뉱",
+      "jamo": [
+        "ㄴ",
+        "ㅟ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_06/6.png",
+      "set_id": "set_06",
+      "text": "닀",
+      "jamo": [
+        "ㄴ",
+        "ㅢ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_06/7.png",
+      "set_id": "set_06",
+      "text": "뎖",
+      "jamo": [
+        "ㄷ",
+        "ㅕ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_06/8.png",
+      "set_id": "set_06",
+      "text": "앸",
+      "jamo": [
+        "ㅇ",
+        "ㅐ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_06/9.png",
+      "set_id": "set_06",
+      "text": "쬞",
+      "jamo": [
+        "ㅉ",
+        "ㅚ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_06/10.png",
+      "set_id": "set_06",
+      "text": "쭈",
+      "jamo": [
+        "ㅉ",
+        "ㅜ",
+        null
+      ]
+    },
+    {
+      "image": "set_06/11.png",
+      "set_id": "set_06",
+      "text": "렘",
+      "jamo": [
+        "ㄹ",
+        "ㅔ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_06/12.png",
+      "set_id": "set_06",
+      "text": "쑑",
+      "jamo": [
+        "ㅆ",
+        "ㅛ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_06/13.png",
+      "set_id": "set_06",
+      "text": "쎉",
+      "jamo": [
+        "ㅆ",
+        "ㅔ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_06/14.png",
+      "set_id": "set_06",
+      "text": "힙",
+      "jamo": [
+        "ㅎ",
+        "ㅣ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_06/15.png",
+      "set_id": "set_06",
+      "text": "볙",
+      "jamo": [
+        "ㅂ",
+        "ㅖ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_06/16.png",
+      "set_id": "set_06",
+      "text": "봚",
+      "jamo": [
+        "ㅂ",
+        "ㅘ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_06/17.png",
+      "set_id": "set_06",
+      "text": "뜞",
+      "jamo": [
+        "ㄸ",
+        "ㅠ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_06/18.png",
+      "set_id": "set_06",
+      "text": "뜨",
+      "jamo": [
+        "ㄸ",
+        "ㅡ",
+        null
+      ]
+    },
+    {
+      "image": "set_06/19.png",
+      "set_id": "set_06",
+      "text": "랖",
+      "jamo": [
+        "ㄹ",
+        "ㅏ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_06/20.png",
+      "set_id": "set_06",
+      "text": "똝",
+      "jamo": [
+        "ㄸ",
+        "ㅗ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_06/21.png",
+      "set_id": "set_06",
+      "text": "몒",
+      "jamo": [
+        "ㅁ",
+        "ㅖ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_06/22.png",
+      "set_id": "set_06",
+      "text": "뫚",
+      "jamo": [
+        "ㅁ",
+        "ㅘ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_06/23.png",
+      "set_id": "set_06",
+      "text": "쳣",
+      "jamo": [
+        "ㅊ",
+        "ㅕ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_06/24.png",
+      "set_id": "set_06",
+      "text": "퐰",
+      "jamo": [
+        "ㅍ",
+        "ㅙ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_06/25.png",
+      "set_id": "set_06",
+      "text": "덋",
+      "jamo": [
+        "ㄷ",
+        "ㅒ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_06/26.png",
+      "set_id": "set_06",
+      "text": "퍌",
+      "jamo": [
+        "ㅍ",
+        "ㅑ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_06/27.png",
+      "set_id": "set_06",
+      "text": "폗",
+      "jamo": [
+        "ㅍ",
+        "ㅖ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_06/28.png",
+      "set_id": "set_06",
+      "text": "훵",
+      "jamo": [
+        "ㅎ",
+        "ㅝ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_06/29.png",
+      "set_id": "set_06",
+      "text": "퉿",
+      "jamo": [
+        "ㅌ",
+        "ㅞ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_06/30.png",
+      "set_id": "set_06",
+      "text": "뿎",
+      "jamo": [
+        "ㅃ",
+        "ㅜ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_06/31.png",
+      "set_id": "set_06",
+      "text": "쨮",
+      "jamo": [
+        "ㅉ",
+        "ㅑ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_06/32.png",
+      "set_id": "set_06",
+      "text": "쟣",
+      "jamo": [
+        "ㅈ",
+        "ㅑ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_06/33.png",
+      "set_id": "set_06",
+      "text": "접",
+      "jamo": [
+        "ㅈ",
+        "ㅓ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_06/34.png",
+      "set_id": "set_06",
+      "text": "욖",
+      "jamo": [
+        "ㅇ",
+        "ㅛ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_06/35.png",
+      "set_id": "set_06",
+      "text": "욘",
+      "jamo": [
+        "ㅇ",
+        "ㅛ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_06/36.png",
+      "set_id": "set_06",
+      "text": "말",
+      "jamo": [
+        "ㅁ",
+        "ㅏ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_06/37.png",
+      "set_id": "set_06",
+      "text": "뇏",
+      "jamo": [
+        "ㄴ",
+        "ㅚ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_06/38.png",
+      "set_id": "set_06",
+      "text": "쵝",
+      "jamo": [
+        "ㅊ",
+        "ㅚ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_06/39.png",
+      "set_id": "set_06",
+      "text": "콿",
+      "jamo": [
+        "ㅋ",
+        "ㅘ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_06/40.png",
+      "set_id": "set_06",
+      "text": "쁂",
+      "jamo": [
+        "ㅃ",
+        "ㅠ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_06/41.png",
+      "set_id": "set_06",
+      "text": "긗",
+      "jamo": [
+        "ㄱ",
+        "ㅢ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_06/42.png",
+      "set_id": "set_06",
+      "text": "좷",
+      "jamo": [
+        "ㅈ",
+        "ㅙ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_06/43.png",
+      "set_id": "set_06",
+      "text": "귋",
+      "jamo": [
+        "ㄱ",
+        "ㅟ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_06/44.png",
+      "set_id": "set_06",
+      "text": "쇚",
+      "jamo": [
+        "ㅅ",
+        "ㅙ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_06/45.png",
+      "set_id": "set_06",
+      "text": "췈",
+      "jamo": [
+        "ㅊ",
+        "ㅝ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_06/46.png",
+      "set_id": "set_06",
+      "text": "뷆",
+      "jamo": [
+        "ㅂ",
+        "ㅞ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_06/47.png",
+      "set_id": "set_06",
+      "text": "턠",
+      "jamo": [
+        "ㅌ",
+        "ㅒ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_06/48.png",
+      "set_id": "set_06",
+      "text": "톲",
+      "jamo": [
+        "ㅌ",
+        "ㅗ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_06/49.png",
+      "set_id": "set_06",
+      "text": "컽",
+      "jamo": [
+        "ㅋ",
+        "ㅓ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_07/0.png",
+      "set_id": "set_07",
+      "text": "헱",
+      "jamo": [
+        "ㅎ",
+        "ㅔ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_07/1.png",
+      "set_id": "set_07",
+      "text": "곘",
+      "jamo": [
+        "ㄱ",
+        "ㅖ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_07/2.png",
+      "set_id": "set_07",
+      "text": "샲",
+      "jamo": [
+        "ㅅ",
+        "ㅑ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_07/3.png",
+      "set_id": "set_07",
+      "text": "눳",
+      "jamo": [
+        "ㄴ",
+        "ㅝ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_07/4.png",
+      "set_id": "set_07",
+      "text": "늙",
+      "jamo": [
+        "ㄴ",
+        "ㅡ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_07/5.png",
+      "set_id": "set_07",
+      "text": "늰",
+      "jamo": [
+        "ㄴ",
+        "ㅢ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_07/6.png",
+      "set_id": "set_07",
+      "text": "돻",
+      "jamo": [
+        "ㄷ",
+        "ㅘ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_07/7.png",
+      "set_id": "set_07",
+      "text": "앴",
+      "jamo": [
+        "ㅇ",
+        "ㅐ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_07/8.png",
+      "set_id": "set_07",
+      "text": "쭘",
+      "jamo": [
+        "ㅉ",
+        "ㅜ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_07/9.png",
+      "set_id": "set_07",
+      "text": "럚",
+      "jamo": [
+        "ㄹ",
+        "ㅒ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_07/10.png",
+      "set_id": "set_07",
+      "text": "렧",
+      "jamo": [
+        "ㄹ",
+        "ㅕ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_07/11.png",
+      "set_id": "set_07",
+      "text": "풘",
+      "jamo": [
+        "ㅍ",
+        "ㅝ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_07/12.png",
+      "set_id": "set_07",
+      "text": "퓵",
+      "jamo": [
+        "ㅍ",
+        "ㅠ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_07/13.png",
+      "set_id": "set_07",
+      "text": "뭃",
+      "jamo": [
+        "ㅁ",
+        "ㅜ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_07/14.png",
+      "set_id": "set_07",
+      "text": "뮳",
+      "jamo": [
+        "ㅁ",
+        "ㅠ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_07/15.png",
+      "set_id": "set_07",
+      "text": "둅",
+      "jamo": [
+        "ㄷ",
+        "ㅛ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_07/16.png",
+      "set_id": "set_07",
+      "text": "듗",
+      "jamo": [
+        "ㄷ",
+        "ㅠ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_07/17.png",
+      "set_id": "set_07",
+      "text": "쑄",
+      "jamo": [
+        "ㅆ",
+        "ㅚ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_07/18.png",
+      "set_id": "set_07",
+      "text": "쏞",
+      "jamo": [
+        "ㅆ",
+        "ㅗ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_07/19.png",
+      "set_id": "set_07",
+      "text": "쐊",
+      "jamo": [
+        "ㅆ",
+        "ㅘ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_07/20.png",
+      "set_id": "set_07",
+      "text": "흷",
+      "jamo": [
+        "ㅎ",
+        "ㅢ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_07/21.png",
+      "set_id": "set_07",
+      "text": "벨",
+      "jamo": [
+        "ㅂ",
+        "ㅔ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_07/22.png",
+      "set_id": "set_07",
+      "text": "볰",
+      "jamo": [
+        "ㅂ",
+        "ㅖ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_07/23.png",
+      "set_id": "set_07",
+      "text": "갶",
+      "jamo": [
+        "ㄱ",
+        "ㅐ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_07/24.png",
+      "set_id": "set_07",
+      "text": "것",
+      "jamo": [
+        "ㄱ",
+        "ㅓ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_07/25.png",
+      "set_id": "set_07",
+      "text": "띻",
+      "jamo": [
+        "ㄸ",
+        "ㅣ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_07/26.png",
+      "set_id": "set_07",
+      "text": "랑",
+      "jamo": [
+        "ㄹ",
+        "ㅏ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_07/27.png",
+      "set_id": "set_07",
+      "text": "뗖",
+      "jamo": [
+        "ㄸ",
+        "ㅔ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_07/28.png",
+      "set_id": "set_07",
+      "text": "뗯",
+      "jamo": [
+        "ㄸ",
+        "ㅕ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_07/29.png",
+      "set_id": "set_07",
+      "text": "쉦",
+      "jamo": [
+        "ㅅ",
+        "ㅞ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_07/30.png",
+      "set_id": "set_07",
+      "text": "슅",
+      "jamo": [
+        "ㅅ",
+        "ㅟ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_07/31.png",
+      "set_id": "set_07",
+      "text": "첚",
+      "jamo": [
+        "ㅊ",
+        "ㅓ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_07/32.png",
+      "set_id": "set_07",
+      "text": "퇴",
+      "jamo": [
+        "ㅌ",
+        "ㅚ",
+        null
+      ]
+    },
+    {
+      "image": "set_07/33.png",
+      "set_id": "set_07",
+      "text": "뽻",
+      "jamo": [
+        "ㅃ",
+        "ㅙ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_07/34.png",
+      "set_id": "set_07",
+      "text": "쿎",
+      "jamo": [
+        "ㅋ",
+        "ㅛ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_07/35.png",
+      "set_id": "set_07",
+      "text": "퀝",
+      "jamo": [
+        "ㅋ",
+        "ㅞ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_07/36.png",
+      "set_id": "set_07",
+      "text": "먹",
+      "jamo": [
+        "ㅁ",
+        "ㅓ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_07/37.png",
+      "set_id": "set_07",
+      "text": "읹",
+      "jamo": [
+        "ㅇ",
+        "ㅣ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_07/38.png",
+      "set_id": "set_07",
+      "text": "쯲",
+      "jamo": [
+        "ㅉ",
+        "ㅢ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_07/39.png",
+      "set_id": "set_07",
+      "text": "참",
+      "jamo": [
+        "ㅊ",
+        "ㅏ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_07/40.png",
+      "set_id": "set_07",
+      "text": "콦",
+      "jamo": [
+        "ㅋ",
+        "ㅗ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_07/41.png",
+      "set_id": "set_07",
+      "text": "쁟",
+      "jamo": [
+        "ㅃ",
+        "ㅡ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_07/42.png",
+      "set_id": "set_07",
+      "text": "뀗",
+      "jamo": [
+        "ㄲ",
+        "ㅟ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_07/43.png",
+      "set_id": "set_07",
+      "text": "꺬",
+      "jamo": [
+        "ㄲ",
+        "ㅒ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_07/44.png",
+      "set_id": "set_07",
+      "text": "꺮",
+      "jamo": [
+        "ㄲ",
+        "ㅒ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_07/45.png",
+      "set_id": "set_07",
+      "text": "졍",
+      "jamo": [
+        "ㅈ",
+        "ㅕ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_07/46.png",
+      "set_id": "set_07",
+      "text": "좹",
+      "jamo": [
+        "ㅈ",
+        "ㅙ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_07/47.png",
+      "set_id": "set_07",
+      "text": "탥",
+      "jamo": [
+        "ㅌ",
+        "ㅐ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_07/48.png",
+      "set_id": "set_07",
+      "text": "턀",
+      "jamo": [
+        "ㅌ",
+        "ㅑ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_07/49.png",
+      "set_id": "set_07",
+      "text": "췒",
+      "jamo": [
+        "ㅊ",
+        "ㅞ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_08/0.png",
+      "set_id": "set_08",
+      "text": "곴",
+      "jamo": [
+        "ㄱ",
+        "ㅗ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_08/1.png",
+      "set_id": "set_08",
+      "text": "샦",
+      "jamo": [
+        "ㅅ",
+        "ㅑ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_08/2.png",
+      "set_id": "set_08",
+      "text": "돡",
+      "jamo": [
+        "ㄷ",
+        "ㅘ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_08/3.png",
+      "set_id": "set_08",
+      "text": "뚇",
+      "jamo": [
+        "ㄸ",
+        "ㅛ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_08/4.png",
+      "set_id": "set_08",
+      "text": "얞",
+      "jamo": [
+        "ㅇ",
+        "ㅒ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_08/5.png",
+      "set_id": "set_08",
+      "text": "쫵",
+      "jamo": [
+        "ㅉ",
+        "ㅙ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_08/6.png",
+      "set_id": "set_08",
+      "text": "렂",
+      "jamo": [
+        "ㄹ",
+        "ㅓ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_08/7.png",
+      "set_id": "set_08",
+      "text": "풐",
+      "jamo": [
+        "ㅍ",
+        "ㅜ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_08/8.png",
+      "set_id": "set_08",
+      "text": "둱",
+      "jamo": [
+        "ㄷ",
+        "ㅝ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_08/9.png",
+      "set_id": "set_08",
+      "text": "쏱",
+      "jamo": [
+        "ㅆ",
+        "ㅗ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_08/10.png",
+      "set_id": "set_08",
+      "text": "흸",
+      "jamo": [
+        "ㅎ",
+        "ㅢ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_08/11.png",
+      "set_id": "set_08",
+      "text": "벴",
+      "jamo": [
+        "ㅂ",
+        "ㅔ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_08/12.png",
+      "set_id": "set_08",
+      "text": "랪",
+      "jamo": [
+        "ㄹ",
+        "ㅐ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_08/13.png",
+      "set_id": "set_08",
+      "text": "똴",
+      "jamo": [
+        "ㄸ",
+        "ㅘ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_08/14.png",
+      "set_id": "set_08",
+      "text": "쉩",
+      "jamo": [
+        "ㅅ",
+        "ㅞ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_08/15.png",
+      "set_id": "set_08",
+      "text": "처",
+      "jamo": [
+        "ㅊ",
+        "ㅓ",
+        null
+      ]
+    },
+    {
+      "image": "set_08/16.png",
+      "set_id": "set_08",
+      "text": "답",
+      "jamo": [
+        "ㄷ",
+        "ㅏ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_08/17.png",
+      "set_id": "set_08",
+      "text": "훪",
+      "jamo": [
+        "ㅎ",
+        "ㅝ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_08/18.png",
+      "set_id": "set_08",
+      "text": "퇣",
+      "jamo": [
+        "ㅌ",
+        "ㅙ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_08/19.png",
+      "set_id": "set_08",
+      "text": "퇽",
+      "jamo": [
+        "ㅌ",
+        "ㅚ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_08/20.png",
+      "set_id": "set_08",
+      "text": "뾡",
+      "jamo": [
+        "ㅃ",
+        "ㅚ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_08/21.png",
+      "set_id": "set_08",
+      "text": "뿙",
+      "jamo": [
+        "ㅃ",
+        "ㅜ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_08/22.png",
+      "set_id": "set_08",
+      "text": "뿧",
+      "jamo": [
+        "ㅃ",
+        "ㅜ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_08/23.png",
+      "set_id": "set_08",
+      "text": "죳",
+      "jamo": [
+        "ㅈ",
+        "ㅛ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_08/24.png",
+      "set_id": "set_08",
+      "text": "짎",
+      "jamo": [
+        "ㅈ",
+        "ㅣ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_08/25.png",
+      "set_id": "set_08",
+      "text": "큖",
+      "jamo": [
+        "ㅋ",
+        "ㅠ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_08/26.png",
+      "set_id": "set_08",
+      "text": "맰",
+      "jamo": [
+        "ㅁ",
+        "ㅐ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_08/27.png",
+      "set_id": "set_08",
+      "text": "멙",
+      "jamo": [
+        "ㅁ",
+        "ㅔ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_08/28.png",
+      "set_id": "set_08",
+      "text": "웛",
+      "jamo": [
+        "ㅇ",
+        "ㅝ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_08/29.png",
+      "set_id": "set_08",
+      "text": "윒",
+      "jamo": [
+        "ㅇ",
+        "ㅟ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_08/30.png",
+      "set_id": "set_08",
+      "text": "꼅",
+      "jamo": [
+        "ㄲ",
+        "ㅕ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_08/31.png",
+      "set_id": "set_08",
+      "text": "팎",
+      "jamo": [
+        "ㅍ",
+        "ㅏ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_08/32.png",
+      "set_id": "set_08",
+      "text": "핓",
+      "jamo": [
+        "ㅍ",
+        "ㅣ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_08/33.png",
+      "set_id": "set_08",
+      "text": "함",
+      "jamo": [
+        "ㅎ",
+        "ㅏ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_08/34.png",
+      "set_id": "set_08",
+      "text": "긴",
+      "jamo": [
+        "ㄱ",
+        "ㅣ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_08/35.png",
+      "set_id": "set_08",
+      "text": "꺛",
+      "jamo": [
+        "ㄲ",
+        "ㅑ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_08/36.png",
+      "set_id": "set_08",
+      "text": "좈",
+      "jamo": [
+        "ㅈ",
+        "ㅗ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_08/37.png",
+      "set_id": "set_08",
+      "text": "킁",
+      "jamo": [
+        "ㅋ",
+        "ㅡ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_08/38.png",
+      "set_id": "set_08",
+      "text": "킆",
+      "jamo": [
+        "ㅋ",
+        "ㅡ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_08/39.png",
+      "set_id": "set_08",
+      "text": "귇",
+      "jamo": [
+        "ㄱ",
+        "ㅟ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_08/40.png",
+      "set_id": "set_08",
+      "text": "냛",
+      "jamo": [
+        "ㄴ",
+        "ㅑ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_08/41.png",
+      "set_id": "set_08",
+      "text": "념",
+      "jamo": [
+        "ㄴ",
+        "ㅕ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_08/42.png",
+      "set_id": "set_08",
+      "text": "솂",
+      "jamo": [
+        "ㅅ",
+        "ㅖ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_08/43.png",
+      "set_id": "set_08",
+      "text": "췏",
+      "jamo": [
+        "ㅊ",
+        "ㅞ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_08/44.png",
+      "set_id": "set_08",
+      "text": "뷰",
+      "jamo": [
+        "ㅂ",
+        "ㅠ",
+        null
+      ]
+    },
+    {
+      "image": "set_08/45.png",
+      "set_id": "set_08",
+      "text": "뷘",
+      "jamo": [
+        "ㅂ",
+        "ㅟ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_08/46.png",
+      "set_id": "set_08",
+      "text": "씋",
+      "jamo": [
+        "ㅆ",
+        "ㅡ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_08/47.png",
+      "set_id": "set_08",
+      "text": "씛",
+      "jamo": [
+        "ㅆ",
+        "ㅢ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_08/48.png",
+      "set_id": "set_08",
+      "text": "쩃",
+      "jamo": [
+        "ㅉ",
+        "ㅒ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_08/49.png",
+      "set_id": "set_08",
+      "text": "쪵",
+      "jamo": [
+        "ㅉ",
+        "ㅖ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_09/0.png",
+      "set_id": "set_09",
+      "text": "홖",
+      "jamo": [
+        "ㅎ",
+        "ㅘ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_09/1.png",
+      "set_id": "set_09",
+      "text": "홭",
+      "jamo": [
+        "ㅎ",
+        "ㅘ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_09/2.png",
+      "set_id": "set_09",
+      "text": "뀽",
+      "jamo": [
+        "ㄲ",
+        "ㅠ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_09/3.png",
+      "set_id": "set_09",
+      "text": "나",
+      "jamo": [
+        "ㄴ",
+        "ㅏ",
+        null
+      ]
+    },
+    {
+      "image": "set_09/4.png",
+      "set_id": "set_09",
+      "text": "믯",
+      "jamo": [
+        "ㅁ",
+        "ㅢ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_09/5.png",
+      "set_id": "set_09",
+      "text": "밖",
+      "jamo": [
+        "ㅂ",
+        "ㅏ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_09/6.png",
+      "set_id": "set_09",
+      "text": "늷",
+      "jamo": [
+        "ㄴ",
+        "ㅢ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_09/7.png",
+      "set_id": "set_09",
+      "text": "뎰",
+      "jamo": [
+        "ㄷ",
+        "ㅖ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_09/8.png",
+      "set_id": "set_09",
+      "text": "뎻",
+      "jamo": [
+        "ㄷ",
+        "ㅖ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_09/9.png",
+      "set_id": "set_09",
+      "text": "뛑",
+      "jamo": [
+        "ㄸ",
+        "ㅝ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_09/10.png",
+      "set_id": "set_09",
+      "text": "얖",
+      "jamo": [
+        "ㅇ",
+        "ㅑ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_09/11.png",
+      "set_id": "set_09",
+      "text": "여",
+      "jamo": [
+        "ㅇ",
+        "ㅕ",
+        null
+      ]
+    },
+    {
+      "image": "set_09/12.png",
+      "set_id": "set_09",
+      "text": "쬏",
+      "jamo": [
+        "ㅉ",
+        "ㅙ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_09/13.png",
+      "set_id": "set_09",
+      "text": "쮍",
+      "jamo": [
+        "ㅉ",
+        "ㅞ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_09/14.png",
+      "set_id": "set_09",
+      "text": "럙",
+      "jamo": [
+        "ㄹ",
+        "ㅒ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_09/15.png",
+      "set_id": "set_09",
+      "text": "뭘",
+      "jamo": [
+        "ㅁ",
+        "ㅝ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_09/16.png",
+      "set_id": "set_09",
+      "text": "둦",
+      "jamo": [
+        "ㄷ",
+        "ㅜ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_09/17.png",
+      "set_id": "set_09",
+      "text": "벋",
+      "jamo": [
+        "ㅂ",
+        "ㅓ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_09/18.png",
+      "set_id": "set_09",
+      "text": "갆",
+      "jamo": [
+        "ㄱ",
+        "ㅏ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_09/19.png",
+      "set_id": "set_09",
+      "text": "겕",
+      "jamo": [
+        "ㄱ",
+        "ㅔ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_09/20.png",
+      "set_id": "set_09",
+      "text": "뜬",
+      "jamo": [
+        "ㄸ",
+        "ㅡ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_09/21.png",
+      "set_id": "set_09",
+      "text": "첈",
+      "jamo": [
+        "ㅊ",
+        "ㅒ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_09/22.png",
+      "set_id": "set_09",
+      "text": "쳆",
+      "jamo": [
+        "ㅊ",
+        "ㅔ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_09/23.png",
+      "set_id": "set_09",
+      "text": "푘",
+      "jamo": [
+        "ㅍ",
+        "ㅚ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_09/24.png",
+      "set_id": "set_09",
+      "text": "뿏",
+      "jamo": [
+        "ㅃ",
+        "ㅜ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_09/25.png",
+      "set_id": "set_09",
+      "text": "죫",
+      "jamo": [
+        "ㅈ",
+        "ㅛ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_09/26.png",
+      "set_id": "set_09",
+      "text": "쥖",
+      "jamo": [
+        "ㅈ",
+        "ㅟ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_09/27.png",
+      "set_id": "set_09",
+      "text": "퀊",
+      "jamo": [
+        "ㅋ",
+        "ㅝ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_09/28.png",
+      "set_id": "set_09",
+      "text": "땢",
+      "jamo": [
+        "ㄸ",
+        "ㅐ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_09/29.png",
+      "set_id": "set_09",
+      "text": "멒",
+      "jamo": [
+        "ㅁ",
+        "ㅓ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_09/30.png",
+      "set_id": "set_09",
+      "text": "놏",
+      "jamo": [
+        "ㄴ",
+        "ㅗ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_09/31.png",
+      "set_id": "set_09",
+      "text": "춅",
+      "jamo": [
+        "ㅊ",
+        "ㅛ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_09/32.png",
+      "set_id": "set_09",
+      "text": "껹",
+      "jamo": [
+        "ㄲ",
+        "ㅕ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_09/33.png",
+      "set_id": "set_09",
+      "text": "뤡",
+      "jamo": [
+        "ㄹ",
+        "ㅞ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_09/34.png",
+      "set_id": "set_09",
+      "text": "쾡",
+      "jamo": [
+        "ㅋ",
+        "ㅙ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_09/35.png",
+      "set_id": "set_09",
+      "text": "쾸",
+      "jamo": [
+        "ㅋ",
+        "ㅚ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_09/36.png",
+      "set_id": "set_09",
+      "text": "튽",
+      "jamo": [
+        "ㅌ",
+        "ㅡ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_09/37.png",
+      "set_id": "set_09",
+      "text": "쀟",
+      "jamo": [
+        "ㅃ",
+        "ㅞ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_09/38.png",
+      "set_id": "set_09",
+      "text": "쁍",
+      "jamo": [
+        "ㅃ",
+        "ㅠ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_09/39.png",
+      "set_id": "set_09",
+      "text": "핈",
+      "jamo": [
+        "ㅍ",
+        "ㅣ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_09/40.png",
+      "set_id": "set_09",
+      "text": "햤",
+      "jamo": [
+        "ㅎ",
+        "ㅑ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_09/41.png",
+      "set_id": "set_09",
+      "text": "꾬",
+      "jamo": [
+        "ㄲ",
+        "ㅛ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_09/42.png",
+      "set_id": "set_09",
+      "text": "탦",
+      "jamo": [
+        "ㅌ",
+        "ㅐ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_09/43.png",
+      "set_id": "set_09",
+      "text": "솏",
+      "jamo": [
+        "ㅅ",
+        "ㅗ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_09/44.png",
+      "set_id": "set_09",
+      "text": "쇋",
+      "jamo": [
+        "ㅅ",
+        "ㅙ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_09/45.png",
+      "set_id": "set_09",
+      "text": "뷕",
+      "jamo": [
+        "ㅂ",
+        "ㅟ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_09/46.png",
+      "set_id": "set_09",
+      "text": "씖",
+      "jamo": [
+        "ㅆ",
+        "ㅢ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_09/47.png",
+      "set_id": "set_09",
+      "text": "씿",
+      "jamo": [
+        "ㅆ",
+        "ㅣ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_09/48.png",
+      "set_id": "set_09",
+      "text": "앯",
+      "jamo": [
+        "ㅇ",
+        "ㅐ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_09/49.png",
+      "set_id": "set_09",
+      "text": "퇎",
+      "jamo": [
+        "ㅌ",
+        "ㅘ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_10/0.png",
+      "set_id": "set_10",
+      "text": "헷",
+      "jamo": [
+        "ㅎ",
+        "ㅔ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_10/1.png",
+      "set_id": "set_10",
+      "text": "괼",
+      "jamo": [
+        "ㄱ",
+        "ㅚ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_10/2.png",
+      "set_id": "set_10",
+      "text": "끝",
+      "jamo": [
+        "ㄲ",
+        "ㅡ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_10/3.png",
+      "set_id": "set_10",
+      "text": "낤",
+      "jamo": [
+        "ㄴ",
+        "ㅏ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_10/4.png",
+      "set_id": "set_10",
+      "text": "돰",
+      "jamo": [
+        "ㄷ",
+        "ㅘ",
+        "ㅁ"
+      ]
+    },
+    {
+      "image": "set_10/5.png",
+      "set_id": "set_10",
+      "text": "뙩",
+      "jamo": [
+        "ㄸ",
+        "ㅚ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_10/6.png",
+      "set_id": "set_10",
+      "text": "뛱",
+      "jamo": [
+        "ㄸ",
+        "ㅟ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_10/7.png",
+      "set_id": "set_10",
+      "text": "럵",
+      "jamo": [
+        "ㄹ",
+        "ㅓ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_10/8.png",
+      "set_id": "set_10",
+      "text": "풷",
+      "jamo": [
+        "ㅍ",
+        "ㅞ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_10/9.png",
+      "set_id": "set_10",
+      "text": "둞",
+      "jamo": [
+        "ㄷ",
+        "ㅜ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_10/10.png",
+      "set_id": "set_10",
+      "text": "쑝",
+      "jamo": [
+        "ㅆ",
+        "ㅛ",
+        "ㅇ"
+      ]
+    },
+    {
+      "image": "set_10/11.png",
+      "set_id": "set_10",
+      "text": "쒑",
+      "jamo": [
+        "ㅆ",
+        "ㅝ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_10/12.png",
+      "set_id": "set_10",
+      "text": "쏖",
+      "jamo": [
+        "ㅆ",
+        "ㅖ",
+        "ㅍ"
+      ]
+    },
+    {
+      "image": "set_10/13.png",
+      "set_id": "set_10",
+      "text": "힚",
+      "jamo": [
+        "ㅎ",
+        "ㅣ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_10/14.png",
+      "set_id": "set_10",
+      "text": "벱",
+      "jamo": [
+        "ㅂ",
+        "ㅔ",
+        "ㅂ"
+      ]
+    },
+    {
+      "image": "set_10/15.png",
+      "set_id": "set_10",
+      "text": "갧",
+      "jamo": [
+        "ㄱ",
+        "ㅐ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_10/16.png",
+      "set_id": "set_10",
+      "text": "떭",
+      "jamo": [
+        "ㄸ",
+        "ㅓ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_10/17.png",
+      "set_id": "set_10",
+      "text": "목",
+      "jamo": [
+        "ㅁ",
+        "ㅗ",
+        "ㄱ"
+      ]
+    },
+    {
+      "image": "set_10/18.png",
+      "set_id": "set_10",
+      "text": "몫",
+      "jamo": [
+        "ㅁ",
+        "ㅗ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_10/19.png",
+      "set_id": "set_10",
+      "text": "슚",
+      "jamo": [
+        "ㅅ",
+        "ㅠ",
+        "ㅄ"
+      ]
+    },
+    {
+      "image": "set_10/20.png",
+      "set_id": "set_10",
+      "text": "슪",
+      "jamo": [
+        "ㅅ",
+        "ㅡ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_10/21.png",
+      "set_id": "set_10",
+      "text": "챩",
+      "jamo": [
+        "ㅊ",
+        "ㅑ",
+        "ㄺ"
+      ]
+    },
+    {
+      "image": "set_10/22.png",
+      "set_id": "set_10",
+      "text": "챷",
+      "jamo": [
+        "ㅊ",
+        "ㅑ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_10/23.png",
+      "set_id": "set_10",
+      "text": "펋",
+      "jamo": [
+        "ㅍ",
+        "ㅓ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_10/24.png",
+      "set_id": "set_10",
+      "text": "편",
+      "jamo": [
+        "ㅍ",
+        "ㅕ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_10/25.png",
+      "set_id": "set_10",
+      "text": "퀄",
+      "jamo": [
+        "ㅋ",
+        "ㅝ",
+        "ㄹ"
+      ]
+    },
+    {
+      "image": "set_10/26.png",
+      "set_id": "set_10",
+      "text": "젠",
+      "jamo": [
+        "ㅈ",
+        "ㅔ",
+        "ㄴ"
+      ]
+    },
+    {
+      "image": "set_10/27.png",
+      "set_id": "set_10",
+      "text": "딟",
+      "jamo": [
+        "ㄷ",
+        "ㅣ",
+        "ㄼ"
+      ]
+    },
+    {
+      "image": "set_10/28.png",
+      "set_id": "set_10",
+      "text": "왺",
+      "jamo": [
+        "ㅇ",
+        "ㅚ",
+        "ㄲ"
+      ]
+    },
+    {
+      "image": "set_10/29.png",
+      "set_id": "set_10",
+      "text": "맲",
+      "jamo": [
+        "ㅁ",
+        "ㅐ",
+        "ㄿ"
+      ]
+    },
+    {
+      "image": "set_10/30.png",
+      "set_id": "set_10",
+      "text": "웲",
+      "jamo": [
+        "ㅇ",
+        "ㅞ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_10/31.png",
+      "set_id": "set_10",
+      "text": "뇫",
+      "jamo": [
+        "ㄴ",
+        "ㅛ",
+        "ㄳ"
+      ]
+    },
+    {
+      "image": "set_10/32.png",
+      "set_id": "set_10",
+      "text": "꽮",
+      "jamo": [
+        "ㄲ",
+        "ㅙ",
+        "ㄻ"
+      ]
+    },
+    {
+      "image": "set_10/33.png",
+      "set_id": "set_10",
+      "text": "류",
+      "jamo": [
+        "ㄹ",
+        "ㅠ",
+        null
+      ]
+    },
+    {
+      "image": "set_10/34.png",
+      "set_id": "set_10",
+      "text": "찆",
+      "jamo": [
+        "ㅉ",
+        "ㅢ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_10/35.png",
+      "set_id": "set_10",
+      "text": "튏",
+      "jamo": [
+        "ㅌ",
+        "ㅟ",
+        "ㅀ"
+      ]
+    },
+    {
+      "image": "set_10/36.png",
+      "set_id": "set_10",
+      "text": "틬",
+      "jamo": [
+        "ㅌ",
+        "ㅢ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_10/37.png",
+      "set_id": "set_10",
+      "text": "쁳",
+      "jamo": [
+        "ㅃ",
+        "ㅡ",
+        "ㅎ"
+      ]
+    },
+    {
+      "image": "set_10/38.png",
+      "set_id": "set_10",
+      "text": "햿",
+      "jamo": [
+        "ㅎ",
+        "ㅒ",
+        "ㅅ"
+      ]
+    },
+    {
+      "image": "set_10/39.png",
+      "set_id": "set_10",
+      "text": "졼",
+      "jamo": [
+        "ㅈ",
+        "ㅗ",
+        "ㄽ"
+      ]
+    },
+    {
+      "image": "set_10/40.png",
+      "set_id": "set_10",
+      "text": "좯",
+      "jamo": [
+        "ㅈ",
+        "ㅙ",
+        "ㄷ"
+      ]
+    },
+    {
+      "image": "set_10/41.png",
+      "set_id": "set_10",
+      "text": "궃",
+      "jamo": [
+        "ㄱ",
+        "ㅜ",
+        "ㅊ"
+      ]
+    },
+    {
+      "image": "set_10/42.png",
+      "set_id": "set_10",
+      "text": "쇀",
+      "jamo": [
+        "ㅅ",
+        "ㅘ",
+        "ㅋ"
+      ]
+    },
+    {
+      "image": "set_10/43.png",
+      "set_id": "set_10",
+      "text": "븉",
+      "jamo": [
+        "ㅂ",
+        "ㅠ",
+        "ㅌ"
+      ]
+    },
+    {
+      "image": "set_10/44.png",
+      "set_id": "set_10",
+      "text": "빚",
+      "jamo": [
+        "ㅂ",
+        "ㅣ",
+        "ㅈ"
+      ]
+    },
+    {
+      "image": "set_10/45.png",
+      "set_id": "set_10",
+      "text": "빦",
+      "jamo": [
+        "ㅃ",
+        "ㅏ",
+        "ㄶ"
+      ]
+    },
+    {
+      "image": "set_10/46.png",
+      "set_id": "set_10",
+      "text": "쪑",
+      "jamo": [
+        "ㅉ",
+        "ㅕ",
+        "ㄾ"
+      ]
+    },
+    {
+      "image": "set_10/47.png",
+      "set_id": "set_10",
+      "text": "쪴",
+      "jamo": [
+        "ㅉ",
+        "ㅖ",
+        "ㅆ"
+      ]
+    },
+    {
+      "image": "set_10/48.png",
+      "set_id": "set_10",
+      "text": "컍",
+      "jamo": [
+        "ㅋ",
+        "ㅒ",
+        "ㄵ"
+      ]
+    },
+    {
+      "image": "set_10/49.png",
+      "set_id": "set_10",
+      "text": "룽",
+      "jamo": [
+        "ㄹ",
+        "ㅜ",
+        "ㅇ"
+      ]
+    }
+  ]
+}
