@@ -2,3 +2,4 @@ train: images/train
 val: images/val
 names:
   0: hangul_char
+test: images/test

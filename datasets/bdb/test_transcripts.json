@@ -1,0 +1,12 @@
+[
+  {
+    "image": "images/test/real_thin_tight.png",
+    "labels": "labels/test/real_thin_tight.txt",
+    "text": "안녕하세요"
+  },
+  {
+    "image": "images/test/real_thick_spaced.png",
+    "labels": "labels/test/real_thick_spaced.txt",
+    "text": "안녕하세요"
+  }
+]

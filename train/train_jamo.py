@@ -196,7 +196,8 @@ def main():
     parser.add_argument("--labels", type=Path, default=DEFAULT_DATA)
     parser.add_argument("--output", type=Path, default=DEFAULT_WEIGHTS)
     parser.add_argument("--device", default="0", help="CUDA device index or cpu")
-    parser.add_argument("--epochs", type=int, default=50)
+    parser.add_argument("--epochs", type=int, default=80)
+    parser.add_argument("--patience", type=int, default=15, help="Epochs without validation improvement; 0 disables")
     parser.add_argument("--batch", type=int, default=32)
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--lr", type=float, default=0.001)
@@ -205,6 +206,8 @@ def main():
     args = parser.parse_args()
     if min(args.epochs, args.batch, args.lr) <= 0 or args.workers < 0:
         parser.error("epochs, batch and learning rate must be positive; workers must be nonnegative")
+    if args.patience < 0:
+        parser.error("patience must be nonnegative")
 
     import torch
     from torch.utils.data import DataLoader
@@ -224,6 +227,7 @@ def main():
     model = make_model().to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr)
     best = None
+    best_epoch = 0
     for epoch in range(1, args.epochs + 1):
         train_loss, _, _ = run_epoch(model, train_loader, device, optimizer)
         val_loss, jamo_accuracy, syllable_accuracy = run_epoch(model, val_loader, device)
@@ -237,6 +241,10 @@ def main():
         if best is None or score > best:
             save_checkpoint(args.output, model)
             best = score
+            best_epoch = epoch
+        if args.patience and epoch - best_epoch >= args.patience:
+            print(f"Early stopping at epoch {epoch}; best epoch was {best_epoch}.", flush=True)
+            break
     print(f"Best jamo checkpoint: {args.output.resolve()}")
 
 

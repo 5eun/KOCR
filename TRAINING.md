@@ -30,6 +30,8 @@ python train/train_bdb.py
 python train/train_jamo.py
 ```
 
+기본 학습 상한은 YOLO 100 epoch, 자모 80 epoch입니다. 검증 성능 개선이 YOLO는 25 epoch, 자모는 15 epoch 동안 없으면 학습을 종료합니다. 스크립트의 `--epochs`와 `--patience`로 조정할 수 있습니다.
+
 한 줄 이미지로 OCR을 확인합니다.
 
 ```bash
@@ -54,3 +56,5 @@ jupyter lab
 ```
 
 브라우저에서 `KoreanOCR.ipynb`를 열고 위에서부터 **Shift+Enter**로 실행합니다. 노트북은 환경과 데이터를 점검한 뒤 YOLO 학습, 자모 학습, 한 줄 OCR 테스트를 순서대로 진행합니다. 로컬 사전학습 가중치를 쓰려면 첫 설정 셀의 `PRETRAINED`에 파일 경로를 넣습니다.
+
+노트북에서 학습 횟수와 조기 종료 기준은 첫 설정 셀의 `BDB_EPOCHS`, `JAMO_EPOCHS`, `BDB_PATIENCE`, `JAMO_PATIENCE`로 조정합니다.

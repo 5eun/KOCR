@@ -76,7 +76,8 @@ def main():
     parser.add_argument("--data", type=Path, default=DEFAULT_DATA)
     parser.add_argument("--model", default="yolo11n.pt", help="Pretrained model name or local checkpoint path")
     parser.add_argument("--device", default="0", help="CUDA device index or cpu")
-    parser.add_argument("--epochs", type=int, default=60)
+    parser.add_argument("--epochs", type=int, default=100)
+    parser.add_argument("--patience", type=int, default=25, help="Epochs without validation improvement")
     parser.add_argument("--imgsz", type=int, default=DEFAULT_IMGSZ)
     parser.add_argument("--batch", type=int, default=4)
     parser.add_argument("--workers", type=int, default=2)
@@ -85,6 +86,8 @@ def main():
     args = parser.parse_args()
     if min(args.epochs, args.imgsz, args.batch) <= 0 or args.workers < 0:
         parser.error("epochs, image size and batch must be positive; workers must be nonnegative")
+    if args.patience < 0:
+        parser.error("patience must be nonnegative")
     if not args.model.lower().endswith(".pt"):
         parser.error("--model must identify a pretrained .pt checkpoint")
 
@@ -101,6 +104,7 @@ def main():
         data=str(data),
         device=str(device.index) if device.type == "cuda" else "cpu",
         epochs=args.epochs,
+        patience=args.patience,
         imgsz=args.imgsz,
         batch=args.batch,
         workers=args.workers,
