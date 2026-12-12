@@ -108,7 +108,7 @@ def fit(spatial, targets, baseline, fine, epochs, seed):
 
 
 def compare_all_jamo(weights, labels, output, val_sets, seed, epochs, device,
-                     train_images=None, aihub_metadata=jamo.DEFAULT_AIHUB):
+                     train_images=None, aihub_metadata=jamo.DEFAULT_AIHUB_SAMPLES, aihub_image_root=None):
     if output.resolve() == weights.resolve():
         raise ValueError("Use a different output path for refined weights.")
     if epochs < 1:
@@ -122,7 +122,9 @@ def compare_all_jamo(weights, labels, output, val_sets, seed, epochs, device,
         raise ValueError("Start from a base model trained with these validation sets.")
     if "medial_residual" in checkpoint or "jamo_residuals" in checkpoint:
         raise ValueError("Start from the base model checkpoint.")
-    training, extra_training = jamo.expand_training(training, validation, aihub_metadata, train_images, seed)
+    training, extra_training = jamo.expand_training(
+        training, validation, aihub_metadata, train_images, seed, aihub_image_root
+    )
     if checkpoint.get("extra_training") != extra_training:
         raise ValueError("Start from a base model trained with these same extra images.")
     model = jamo.make_model().to(device).eval()

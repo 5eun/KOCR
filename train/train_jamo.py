@@ -14,6 +14,8 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA = ROOT / "datasets" / "origin" / "labels.json"
 DEFAULT_AIHUB = ROOT / "datasets" / "13.한국어글자체" / "01.손글씨" / "handwriting_data_info_clean.json"
+DEFAULT_AIHUB_SAMPLES = ROOT / "datasets" / "aihub_jamo_train30k.json"
+DEFAULT_AIHUB_IMAGE_ROOT = DEFAULT_AIHUB.parent
 DEFAULT_WEIGHTS = ROOT / "runs" / "jamo" / "best.pt"
 DEFAULT_VALIDATION_SETS = 5
 IMAGE_SIZE = 64
@@ -72,18 +74,56 @@ def split_samples(samples, val_set_count, seed):
     return train, validation
 
 
-def expand_training(training, validation, metadata, total, seed):
+def aihub_row(path, text):
+    initial_medial, final = divmod(ord(text) - 0xAC00, len(FINALS))
+    initial, medial = divmod(initial_medial, len(MEDIALS))
+    return path, f"aihub:{path.parent.name}", (initial, medial, final)
+
+
+def training_fingerprint(rows):
+    selected = hashlib.sha256()
+    for path, _, target in rows:
+        selected.update(f"{path.stem}:{compose_hangul(*target)}\n".encode("utf-8"))
+    return selected.hexdigest()
+
+
+def expand_training(training, validation, metadata, total, seed, image_root=None):
     if total is None or total == len(training):
         return training, None
     if total < len(training):
         raise ValueError(f"Target must be at least the existing {len(training)} training images.")
     if not metadata.is_file():
         raise FileNotFoundError(f"AI Hub metadata is required for expanded training: {metadata}")
-    folders = sorted(metadata.parent.glob("*_handwriting_syllable_images/*_syllable"))
-    if not folders:
-        raise FileNotFoundError(f"AI Hub syllable image folders are missing under {metadata.parent}")
     holdout_text = {compose_hangul(*target) for _, _, target in validation}
-    annotations = json.loads(metadata.read_text(encoding="utf-8-sig"))["annotations"]
+    data = json.loads(metadata.read_text(encoding="utf-8-sig"))
+    if "samples" in data:
+        validation_sets = sorted({set_id for _, set_id, _ in validation})
+        if (data["seed"], data["validation_sets"], len(training) + len(data["samples"])) != (
+                seed, validation_sets, total):
+            raise ValueError("This AI Hub sample list is for the 30k experiment with seed 42 and 5 validation sets.")
+        image_root = (image_root or DEFAULT_AIHUB_IMAGE_ROOT).resolve()
+        if not image_root.is_dir():
+            raise FileNotFoundError(f"AI Hub PNG folders are missing: {image_root}. Set AIHUB_IMAGE_ROOT.")
+        added = []
+        seen = set()
+        for filename, text in data["samples"]:
+            path = (image_root / filename).resolve()
+            if not path.is_relative_to(image_root) or path in seen:
+                raise ValueError(f"Invalid or duplicate AI Hub image path: {filename}")
+            if not path.is_file():
+                raise FileNotFoundError(f"AI Hub PNG missing: {path}. Check the extracted image folders.")
+            if len(text) != 1 or not "가" <= text <= "힣" or text in holdout_text:
+                raise ValueError(f"Invalid or held-out AI Hub label: {text!r}")
+            seen.add(path)
+            added.append(aihub_row(path, text))
+        return training + added, training_fingerprint(added)
+
+    image_root = image_root or metadata.parent
+    folders = sorted(image_root.glob("*_handwriting_syllable_images/*_syllable"))
+    if not folders:
+        raise FileNotFoundError(f"AI Hub syllable image folders are missing under {image_root}")
+    annotations = data.pop("annotations")
+    del data
     by_syllable = defaultdict(list)
     rng = random.Random(seed)
     rng.shuffle(annotations)
@@ -109,7 +149,6 @@ def expand_training(training, validation, metadata, total, seed):
             groups.add(group)
         by_syllable[text] = iter(ordered + repeated)
     added = []
-    selected = hashlib.sha256()
     syllables = sorted(by_syllable)
     while syllables and len(training) + len(added) < total:
         rng.shuffle(syllables)
@@ -122,13 +161,10 @@ def expand_training(training, validation, metadata, total, seed):
                     break
             else:
                 continue
-            initial_medial, final = divmod(ord(text) - 0xAC00, len(FINALS))
-            initial, medial = divmod(initial_medial, len(MEDIALS))
-            added.append((path, f"aihub:{path.parent.name}", (initial, medial, final)))
-            selected.update(f"{image_id}:{text}\n".encode("utf-8"))
+            added.append(aihub_row(path, text))
             available.append(text)
             if len(training) + len(added) == total:
-                return training + added, selected.hexdigest()
+                return training + added, training_fingerprint(added)
         syllables = available
     raise ValueError(f"Found only {len(added)} eligible AI Hub images; need {total - len(training)}.")
 
@@ -282,7 +318,8 @@ def main():
     parser.add_argument("--lr", type=float, default=0.001)
     parser.add_argument("--val-sets", type=int, default=DEFAULT_VALIDATION_SETS)
     parser.add_argument("--train-images", type=int, help="Total training images after adding AI Hub handwriting")
-    parser.add_argument("--aihub-metadata", type=Path, default=DEFAULT_AIHUB)
+    parser.add_argument("--aihub-metadata", type=Path, default=DEFAULT_AIHUB_SAMPLES)
+    parser.add_argument("--aihub-image-root", type=Path)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     if min(args.epochs, args.batch, args.lr) <= 0 or args.workers < 0:
@@ -297,7 +334,9 @@ def main():
     torch.manual_seed(args.seed)
     train, validation = split_samples(load_samples(args.labels), args.val_sets, args.seed)
     validation_ids = sorted({set_id for _, set_id, _ in validation})
-    train, extra_training = expand_training(train, validation, args.aihub_metadata, args.train_images, args.seed)
+    train, extra_training = expand_training(
+        train, validation, args.aihub_metadata, args.train_images, args.seed, args.aihub_image_root
+    )
     suffix = f"_train{len(train)}" if extra_training else ""
     output = args.output or DEFAULT_WEIGHTS.with_name(f"best_val{args.val_sets}{suffix}.pt")
     print(f"{device}: {len(train)} train, {len(validation)} validation ({', '.join(validation_ids)})", flush=True)

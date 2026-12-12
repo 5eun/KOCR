@@ -34,7 +34,7 @@ python train/train_jamo.py
 
 자모 모델은 기본적으로 5개 세트를 검증에 사용합니다. 현재 데이터와 시드 42에서 학습은 9,600장, 검증은 2,240장입니다. 이전 검증 세트 `set_04`와 `set_21`도 포함됩니다. 새 분할로 처음부터 학습한 가중치는 `runs/jamo/best_val5.pt`에 저장합니다.
 
-AI Hub 원본 손글씨를 추가하는 실험은 `python train/train_jamo.py --train-images 30000`으로 실행합니다. 원본 이미지와 라벨 폴더를 `datasets/13.한국어글자체/01.손글씨/`에 두거나 `--aihub-metadata`에 원본 라벨 경로를 지정하세요. 기본 출력은 `runs/jamo/best_val5_train30000.pt`입니다.
+AI Hub 손글씨를 추가하는 실험은 `python train/train_jamo.py --train-images 30000`으로 실행합니다. Git에 포함된 `datasets/aihub_jamo_train30k.json`에 추가 이미지 20,400장의 경로와 라벨이 있습니다. PNG 원본 폴더는 DGX의 `datasets/13.한국어글자체/01.손글씨/`에 두거나 `--aihub-image-root`로 해당 경로를 지정하세요. 기본 출력은 `runs/jamo/best_val5_train30000.pt`입니다. 다른 분할이나 학습 수량에는 `--aihub-metadata`로 원본 메타데이터 JSON을 지정하세요.
 
 한 줄 이미지로 OCR을 확인합니다.
 
@@ -60,4 +60,4 @@ jupyter lab
 노트북에서 학습 횟수와 조기 종료 기준은 첫 설정 셀의 `BDB_EPOCHS`, `JAMO_EPOCHS`, `BDB_PATIENCE`, `JAMO_PATIENCE`로 조정합니다.
 자모 검증 세트 수는 `JAMO_VAL_SETS`로 조정합니다. 중성 혼동 행렬 셀은 같은 검증 세트를 사용해 학습한 체크포인트의 중성 및 음절 정확도를 표시합니다.
 
-노트북의 `JAMO_TRAIN_IMAGES = 30_000`을 사용하면 검증셋 2,240장을 유지하면서 AI Hub 원본을 추가합니다. DGX에 원본 폴더를 준비한 뒤 3절과 3.1절을 실행하세요. 3.1절은 같은 학습 표본으로 보정층을 학습하고 `best_val5_train30000_refined_4x4.pt`에 저장합니다. 기존 9,600장 조건은 `JAMO_TRAIN_IMAGES = None`으로 선택합니다.
+노트북의 `JAMO_TRAIN_IMAGES = 30_000`을 사용하면 검증셋 2,240장을 유지하면서 AI Hub 이미지를 추가합니다. DGX에 PNG 원본 폴더를 준비하고 `AIHUB_IMAGE_ROOT`를 지정한 뒤 3절과 3.1절을 실행하세요. 3.1절은 같은 학습 표본으로 보정층을 학습하고 `best_val5_train30000_refined_4x4.pt`에 저장합니다. 기존 9,600장 조건은 `JAMO_TRAIN_IMAGES = None`으로 선택합니다.
