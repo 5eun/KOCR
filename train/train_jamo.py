@@ -1,6 +1,8 @@
 """Train a shared handwritten Hangul classifier with three jamo outputs."""
 
 import argparse
+from collections import defaultdict
+import hashlib
 import json
 import random
 from pathlib import Path
@@ -11,6 +13,7 @@ from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA = ROOT / "datasets" / "origin" / "labels.json"
+DEFAULT_AIHUB = ROOT / "datasets" / "13.한국어글자체" / "01.손글씨" / "handwriting_data_info_clean.json"
 DEFAULT_WEIGHTS = ROOT / "runs" / "jamo" / "best.pt"
 DEFAULT_VALIDATION_SETS = 5
 IMAGE_SIZE = 64
@@ -69,6 +72,67 @@ def split_samples(samples, val_set_count, seed):
     return train, validation
 
 
+def expand_training(training, validation, metadata, total, seed):
+    if total is None or total == len(training):
+        return training, None
+    if total < len(training):
+        raise ValueError(f"Target must be at least the existing {len(training)} training images.")
+    if not metadata.is_file():
+        raise FileNotFoundError(f"AI Hub metadata is required for expanded training: {metadata}")
+    folders = sorted(metadata.parent.glob("*_handwriting_syllable_images/*_syllable"))
+    if not folders:
+        raise FileNotFoundError(f"AI Hub syllable image folders are missing under {metadata.parent}")
+    holdout_text = {compose_hangul(*target) for _, _, target in validation}
+    annotations = json.loads(metadata.read_text(encoding="utf-8-sig"))["annotations"]
+    by_syllable = defaultdict(list)
+    rng = random.Random(seed)
+    rng.shuffle(annotations)
+    seen_ids = set()
+    for row in annotations:
+        text = row["text"]
+        attrs = row["attributes"]
+        if len(text) != 1 or not "가" <= text <= "힣" or text in holdout_text or attrs["type"] != "글자(음절)":
+            continue
+        image_id = row["image_id"]
+        if not image_id.isascii() or not image_id.isdecimal():
+            raise ValueError(f"Invalid AI Hub image ID: {image_id!r}")
+        if image_id not in seen_ids:
+            seen_ids.add(image_id)
+            group = tuple(attrs.get(key) for key in ("gender", "age", "job"))
+            by_syllable[text].append((image_id, group))
+    # Prefer a new demographic group before reusing one for a syllable.
+    for text, candidates in by_syllable.items():
+        groups = set()
+        ordered, repeated = [], []
+        for image_id, group in candidates:
+            (repeated if group in groups else ordered).append(image_id)
+            groups.add(group)
+        by_syllable[text] = iter(ordered + repeated)
+    added = []
+    selected = hashlib.sha256()
+    syllables = sorted(by_syllable)
+    while syllables and len(training) + len(added) < total:
+        rng.shuffle(syllables)
+        available = []
+        for text in syllables:
+            for image_id in by_syllable[text]:
+                path = next((folder / f"{image_id}.png" for folder in folders
+                             if (folder / f"{image_id}.png").is_file()), None)
+                if path is not None:
+                    break
+            else:
+                continue
+            initial_medial, final = divmod(ord(text) - 0xAC00, len(FINALS))
+            initial, medial = divmod(initial_medial, len(MEDIALS))
+            added.append((path, f"aihub:{path.parent.name}", (initial, medial, final)))
+            selected.update(f"{image_id}:{text}\n".encode("utf-8"))
+            available.append(text)
+            if len(training) + len(added) == total:
+                return training + added, selected.hexdigest()
+        syllables = available
+    raise ValueError(f"Found only {len(added)} eligible AI Hub images; need {total - len(training)}.")
+
+
 def select_device(device):
     import torch
 
@@ -96,6 +160,16 @@ def glyph_tensor(image, image_size=IMAGE_SIZE):
     return pixels.float() / 255
 
 
+def sample_tensor(image, set_id, image_size=IMAGE_SIZE):
+    if set_id.startswith("aihub:"):
+        gray = image.convert("L")
+        bbox = gray.point(lambda value: 255 if value < 140 else 0).getbbox()
+        return glyph_tensor(gray.crop(bbox) if bbox else gray, image_size)
+    margin = SOURCE_MARGIN
+    tight = image.crop((margin, margin, image.width - margin, image.height - margin))
+    return glyph_tensor(tight, image_size)
+
+
 class JamoDataset:
     def __init__(self, samples):
         self.samples = samples
@@ -106,11 +180,9 @@ class JamoDataset:
     def __getitem__(self, index):
         import torch
 
-        path, _, target = self.samples[index]
+        path, set_id, target = self.samples[index]
         with Image.open(path) as image:
-            margin = SOURCE_MARGIN
-            tight = image.crop((margin, margin, image.width - margin, image.height - margin))
-            return glyph_tensor(tight), torch.tensor(target, dtype=torch.long)
+            return sample_tensor(image, set_id), torch.tensor(target, dtype=torch.long)
 
 
 def make_model():
@@ -179,7 +251,7 @@ def run_epoch(model, loader, device, optimizer=None):
     return losses.item() / total, jamo_accuracy, correct_syllables.item() / total
 
 
-def save_checkpoint(path, model, validation_ids):
+def save_checkpoint(path, model, validation_ids, extra_training=None):
     import torch
 
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -191,6 +263,7 @@ def save_checkpoint(path, model, validation_ids):
             "jamo": JAMO,
             "image_size": IMAGE_SIZE,
             "validation_sets": tuple(validation_ids),
+            "extra_training": extra_training,
         }, temporary_path)
         temporary_path.replace(path)
     finally:
@@ -208,6 +281,8 @@ def main():
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--lr", type=float, default=0.001)
     parser.add_argument("--val-sets", type=int, default=DEFAULT_VALIDATION_SETS)
+    parser.add_argument("--train-images", type=int, help="Total training images after adding AI Hub handwriting")
+    parser.add_argument("--aihub-metadata", type=Path, default=DEFAULT_AIHUB)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     if min(args.epochs, args.batch, args.lr) <= 0 or args.workers < 0:
@@ -222,7 +297,9 @@ def main():
     torch.manual_seed(args.seed)
     train, validation = split_samples(load_samples(args.labels), args.val_sets, args.seed)
     validation_ids = sorted({set_id for _, set_id, _ in validation})
-    output = args.output or DEFAULT_WEIGHTS.with_name(f"best_val{args.val_sets}.pt")
+    train, extra_training = expand_training(train, validation, args.aihub_metadata, args.train_images, args.seed)
+    suffix = f"_train{len(train)}" if extra_training else ""
+    output = args.output or DEFAULT_WEIGHTS.with_name(f"best_val{args.val_sets}{suffix}.pt")
     print(f"{device}: {len(train)} train, {len(validation)} validation ({', '.join(validation_ids)})", flush=True)
     loader_options = {
         "batch_size": args.batch,
@@ -246,7 +323,7 @@ def main():
         )
         score = (syllable_accuracy, -val_loss)
         if best is None or score > best:
-            save_checkpoint(output, model, validation_ids)
+            save_checkpoint(output, model, validation_ids, extra_training)
             best = score
             best_epoch = epoch
         if args.patience and epoch - best_epoch >= args.patience:
