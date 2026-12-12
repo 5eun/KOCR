@@ -5,8 +5,10 @@ from collections import defaultdict
 import hashlib
 import json
 import random
-from pathlib import Path
-from tempfile import NamedTemporaryFile
+from pathlib import Path, PurePosixPath
+from shutil import copyfileobj
+from tempfile import NamedTemporaryFile, TemporaryDirectory
+from zipfile import ZipFile
 
 from PIL import Image, ImageOps
 
@@ -15,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA = ROOT / "datasets" / "origin" / "labels.json"
 DEFAULT_AIHUB = ROOT / "datasets" / "13.한국어글자체" / "01.손글씨" / "handwriting_data_info_clean.json"
 DEFAULT_AIHUB_SAMPLES = ROOT / "datasets" / "aihub_jamo_train30k.json"
-DEFAULT_AIHUB_IMAGE_ROOT = DEFAULT_AIHUB.parent
+DEFAULT_AIHUB_IMAGE_ROOT = ROOT / "datasets" / "aihub_jamo_train30k_images"
 DEFAULT_WEIGHTS = ROOT / "runs" / "jamo" / "best.pt"
 DEFAULT_VALIDATION_SETS = 5
 IMAGE_SIZE = 64
@@ -87,6 +89,32 @@ def training_fingerprint(rows):
     return selected.hexdigest()
 
 
+def prepare_aihub_images(image_root, filenames):
+    if image_root.is_dir():
+        return
+    archive = image_root.with_suffix(".zip")
+    if not archive.is_file():
+        raise FileNotFoundError(
+            f"Copy the AI Hub image archive to {archive}, or set AIHUB_IMAGE_ROOT "
+            "to an extracted folder containing the image paths from the sample list."
+        )
+    with ZipFile(archive) as images, TemporaryDirectory(dir=image_root.parent) as temp:
+        staging = Path(temp) / "images"
+        for filename in filenames:
+            relative = PurePosixPath(filename)
+            if (relative.is_absolute() or ".." in relative.parts or "\\" in filename
+                    or ":" in filename or relative.suffix.lower() != ".png"):
+                raise ValueError(f"Invalid AI Hub archive path: {filename}")
+            path = staging.joinpath(*relative.parts)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            try:
+                with images.open(filename) as source, path.open("wb") as target:
+                    copyfileobj(source, target)
+            except KeyError as error:
+                raise FileNotFoundError(f"AI Hub image archive is missing {filename}: {archive}") from error
+        staging.rename(image_root)
+
+
 def expand_training(training, validation, metadata, total, seed, image_root=None):
     if total is None or total == len(training):
         return training, None
@@ -102,8 +130,7 @@ def expand_training(training, validation, metadata, total, seed, image_root=None
                 seed, validation_sets, total):
             raise ValueError("This AI Hub sample list is for the 30k experiment with seed 42 and 5 validation sets.")
         image_root = (image_root or DEFAULT_AIHUB_IMAGE_ROOT).resolve()
-        if not image_root.is_dir():
-            raise FileNotFoundError(f"AI Hub PNG folders are missing: {image_root}. Set AIHUB_IMAGE_ROOT.")
+        prepare_aihub_images(image_root, (filename for filename, _ in data["samples"]))
         added = []
         seen = set()
         for filename, text in data["samples"]:

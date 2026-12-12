@@ -3,3 +3,5 @@
 __pycache__/
 .ipynb_checkpoints/
 /datasets/bdb/labels/*.cache
+/datasets/aihub_jamo_train30k_images/
+/datasets/aihub_jamo_train30k_images.zip
