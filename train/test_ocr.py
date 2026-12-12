@@ -128,10 +128,10 @@ def recognize_line(image_path, bdb_weights, jamo_weights, device_arg, imgsz, con
         raise ValueError("Jamo checkpoint uses a different class order or image size")
     classifier = train_jamo.make_model()
     classifier.load_state_dict(checkpoint["state_dict"])
-    if "medial_residual" in checkpoint:
+    if "medial_residual" in checkpoint or "jamo_residuals" in checkpoint:
         from compare_medial_features import RefinedJamo
 
-        classifier = RefinedJamo(classifier, checkpoint["medial_residual"])
+        classifier = RefinedJamo(classifier, checkpoint)
     classifier.to(device).eval()
     crops = [train_jamo.glyph_tensor(image.crop(box)) for box, _ in detections]
     batch = torch.stack(crops).to(device)
