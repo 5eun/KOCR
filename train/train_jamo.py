@@ -12,6 +12,7 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA = ROOT / "datasets" / "origin" / "labels.json"
 DEFAULT_WEIGHTS = ROOT / "runs" / "jamo" / "best.pt"
+DEFAULT_VALIDATION_SETS = 5
 IMAGE_SIZE = 64
 SOURCE_MARGIN = 10
 INITIALS = tuple("ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ")
@@ -178,14 +179,19 @@ def run_epoch(model, loader, device, optimizer=None):
     return losses.item() / total, jamo_accuracy, correct_syllables.item() / total
 
 
-def save_checkpoint(path, model):
+def save_checkpoint(path, model, validation_ids):
     import torch
 
     path.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(dir=path.parent, suffix=".pt", delete=False) as temporary:
         temporary_path = Path(temporary.name)
     try:
-        torch.save({"state_dict": model.state_dict(), "jamo": JAMO, "image_size": IMAGE_SIZE}, temporary_path)
+        torch.save({
+            "state_dict": model.state_dict(),
+            "jamo": JAMO,
+            "image_size": IMAGE_SIZE,
+            "validation_sets": tuple(validation_ids),
+        }, temporary_path)
         temporary_path.replace(path)
     finally:
         temporary_path.unlink(missing_ok=True)
@@ -194,14 +200,14 @@ def save_checkpoint(path, model):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--labels", type=Path, default=DEFAULT_DATA)
-    parser.add_argument("--output", type=Path, default=DEFAULT_WEIGHTS)
+    parser.add_argument("--output", type=Path, help="Defaults to runs/jamo/best_val<N>.pt")
     parser.add_argument("--device", default="0", help="CUDA device index or cpu")
     parser.add_argument("--epochs", type=int, default=80)
     parser.add_argument("--patience", type=int, default=15, help="Epochs without validation improvement; 0 disables")
     parser.add_argument("--batch", type=int, default=32)
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--lr", type=float, default=0.001)
-    parser.add_argument("--val-sets", type=int, default=2)
+    parser.add_argument("--val-sets", type=int, default=DEFAULT_VALIDATION_SETS)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     if min(args.epochs, args.batch, args.lr) <= 0 or args.workers < 0:
@@ -216,6 +222,7 @@ def main():
     torch.manual_seed(args.seed)
     train, validation = split_samples(load_samples(args.labels), args.val_sets, args.seed)
     validation_ids = sorted({set_id for _, set_id, _ in validation})
+    output = args.output or DEFAULT_WEIGHTS.with_name(f"best_val{args.val_sets}.pt")
     print(f"{device}: {len(train)} train, {len(validation)} validation ({', '.join(validation_ids)})", flush=True)
     loader_options = {
         "batch_size": args.batch,
@@ -239,13 +246,13 @@ def main():
         )
         score = (syllable_accuracy, -val_loss)
         if best is None or score > best:
-            save_checkpoint(args.output, model)
+            save_checkpoint(output, model, validation_ids)
             best = score
             best_epoch = epoch
         if args.patience and epoch - best_epoch >= args.patience:
             print(f"Early stopping at epoch {epoch}; best epoch was {best_epoch}.", flush=True)
             break
-    print(f"Best jamo checkpoint: {args.output.resolve()}")
+    print(f"Best jamo checkpoint: {output.resolve()}")
 
 
 if __name__ == "__main__":

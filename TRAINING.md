@@ -32,17 +32,15 @@ python train/train_jamo.py
 
 기본 학습 상한은 YOLO 100 epoch, 자모 80 epoch입니다. 검증 성능 개선이 YOLO는 25 epoch, 자모는 15 epoch 동안 없으면 학습을 종료합니다. 스크립트의 `--epochs`와 `--patience`로 조정할 수 있습니다.
 
+자모 모델은 기본적으로 5개 세트를 검증에 사용합니다. 현재 데이터와 시드 42에서 학습은 9,600장, 검증은 2,240장입니다. 이전 검증 세트 `set_04`와 `set_21`도 포함됩니다. 새 분할로 처음부터 학습한 가중치는 `runs/jamo/best_val5.pt`에 저장합니다.
+
 한 줄 이미지로 OCR을 확인합니다.
 
 ```bash
-python train/test_ocr.py --image datasets/bdb/images/val/set_05_10.png --show-boxes
+python train/test_ocr.py --image datasets/bdb/images/val/set_05_10.png --jamo-weights runs/jamo/best_val5.pt --show-boxes
 ```
 
-YOLO를 재학습한 뒤에는 학습 마지막에 출력된 `best.pt` 경로를 `--bdb-weights`로 지정합니다.
-
-```bash
-python train/test_ocr.py --image datasets/bdb/images/val/set_05_10.png --bdb-weights runs/bdb/train2/weights/best.pt --show-boxes
-```
+기본 검출 가중치는 `runs/bdb/train-6/weights/best.pt`입니다. 새 YOLO 가중치를 평가할 때는 학습 마지막에 출력된 경로를 `--bdb-weights`로 지정합니다.
 
 사전학습 가중치를 직접 준비한 경우 검출 학습을 `python train/train_bdb.py --model /경로/yolo11n.pt`로 실행합니다.
 
@@ -55,6 +53,7 @@ uv pip install jupyterlab
 jupyter lab
 ```
 
-브라우저에서 `KoreanOCR.ipynb`를 열고 위에서부터 **Shift+Enter**로 실행합니다. 노트북은 환경과 데이터를 점검한 뒤 YOLO 학습, 자모 학습, 한 줄 OCR 테스트를 순서대로 진행합니다. 로컬 사전학습 가중치를 쓰려면 첫 설정 셀의 `PRETRAINED`에 파일 경로를 넣습니다.
+브라우저에서 `KoreanOCR.ipynb`를 열고 위에서부터 **Shift+Enter**로 실행합니다. 기본 설정은 YOLO의 `train-6` 가중치를 사용하고 자모 모델만 학습합니다. YOLO를 다시 학습하려면 설정 셀의 `TRAIN_YOLO`를 `True`로 바꾸세요. YOLO 학습에 로컬 사전학습 가중치를 쓰려면 `PRETRAINED`에 파일 경로를 넣습니다.
 
 노트북에서 학습 횟수와 조기 종료 기준은 첫 설정 셀의 `BDB_EPOCHS`, `JAMO_EPOCHS`, `BDB_PATIENCE`, `JAMO_PATIENCE`로 조정합니다.
+자모 검증 세트 수는 `JAMO_VAL_SETS`로 조정합니다. 중성 혼동 행렬 셀은 같은 검증 세트를 사용해 학습한 체크포인트의 중성 및 음절 정확도를 표시합니다.

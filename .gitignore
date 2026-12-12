@@ -1,2 +1,5 @@
 /.idea/
 /datasets/13.한국어글자체/
+__pycache__/
+.ipynb_checkpoints/
+/datasets/bdb/labels/*.cache

@@ -82,7 +82,7 @@ def check_data(bdb_config, jamo_labels):
             if min(image.size) <= 2 * margin:
                 raise ValueError(f"Image is too small for the {margin}-pixel margins: {path}")
             image.verify()
-    train, validation = train_jamo.split_samples(samples, val_set_count=2, seed=42)
+    train, validation = train_jamo.split_samples(samples, train_jamo.DEFAULT_VALIDATION_SETS, seed=42)
     print(f"Jamo: {len(train)} train, {len(validation)} validation, valid Unicode composition")
 
 
@@ -126,9 +126,13 @@ def recognize_line(image_path, bdb_weights, jamo_weights, device_arg, imgsz, con
     checkpoint = torch.load(jamo_weights, map_location="cpu", weights_only=True)
     if checkpoint["jamo"] != train_jamo.JAMO or checkpoint["image_size"] != train_jamo.IMAGE_SIZE:
         raise ValueError("Jamo checkpoint uses a different class order or image size")
-    classifier = train_jamo.make_model().to(device)
+    classifier = train_jamo.make_model()
     classifier.load_state_dict(checkpoint["state_dict"])
-    classifier.eval()
+    if "medial_residual" in checkpoint:
+        from compare_medial_features import RefinedJamo
+
+        classifier = RefinedJamo(classifier, checkpoint["medial_residual"])
+    classifier.to(device).eval()
     crops = [train_jamo.glyph_tensor(image.crop(box)) for box, _ in detections]
     batch = torch.stack(crops).to(device)
     with torch.inference_mode():

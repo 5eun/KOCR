@@ -10,7 +10,7 @@ from train_jamo import ROOT, select_device
 DEFAULT_DATA = ROOT / "datasets" / "bdb" / "data.yaml"
 DEFAULT_IMGSZ = 1280
 RUNS = ROOT / "runs" / "bdb"
-DEFAULT_WEIGHTS = RUNS / "train" / "weights" / "best.pt"
+DEFAULT_WEIGHTS = RUNS / "train-6" / "weights" / "best.pt"
 IMAGE_EXTENSIONS = {".png", ".jpg"}
 
 
