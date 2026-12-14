@@ -1,0 +1,2 @@
+Baseline: initial=90.7% medial=84.0% final=91.2% syllable=71.2% (1594/2240) unseen=876/1270
+Refined 4x4: initial=94.8% medial=90.0% final=94.6% syllable=82.5% (1848/2240) unseen=1025/1270

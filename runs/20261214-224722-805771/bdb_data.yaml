@@ -1,0 +1,6 @@
+names:
+  0: hangul_char
+path: /home/user/Desktop/20265170/KOCR/datasets/bdb
+test: images/test
+train: images/train
+val: images/val
