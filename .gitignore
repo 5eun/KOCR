@@ -1,7 +1,9 @@
-/.idea/
-/datasets/13.한국어글자체/
-__pycache__/
+/dataset.zip
+/dataset.zip.tmp
+/datasets/
+/runs/
+/test/
+*.pt
 .ipynb_checkpoints/
-/datasets/bdb/labels/*.cache
-/datasets/aihub_jamo_train30k_images/
-/datasets/aihub_jamo_train30k_images.zip
+__pycache__/
+.venv/
